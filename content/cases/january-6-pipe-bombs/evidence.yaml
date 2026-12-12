@@ -4173,3 +4173,256 @@
   exactLocator: p. 1
   reviewState: ai_extracted
   origin: *o17n
+
+# ── 2026-12-12: the filings of November 24 to December 7, and the December 8 hearing ──
+# Several filings name the former officer, her partner and Cole's relatives; quotations
+# are taken around the names, and nothing about their private lives is recorded.
+
+- id: PIPE-E249
+  title: "The defense agrees the family's subpoenas were lifted after he talked, and says the government served them the day of the arrest"
+  claimIds: [PIPE-C097]
+  sourceId: SRC-PIPE-ECF150-DEFENSE-SUPPRESSION-REPLY
+  direction: supports
+  strength: moderate
+  sourceStatement: >-
+    "The government created the obligation it now invokes, serving Mr. Cole’s family with federal grand jury subpoenas on the day of the arrest." "After Mr. Cole made statements, the U.S. Attorney’s Office told the agents to inform everyone served that they could"
+  editorInference: >-
+    The adverse party now confirms the government's account of the subpoenas and their release, citing the FBI's own record of the instruction (its sealed Exhibit H). It disputes what they mean: it says Cole did not know of the subpoenas, that the agents spoke of interviews rather than a grand jury, and that the obligation they offered to lift was one the government had created that morning. Whether that is coercive is for the court; the facts of the subpoenas are now common ground.
+  exactLocator: p. 3
+  limitations:
+    - "The subpoenas and the instruction to disregard them are sealed exhibits; both parties describe them, and the public has not seen them."
+  reviewState: ai_extracted
+  origin: &o18n
+    ref: "operator session 2026-12-12: the docket of United States v. Cole read from the RECAP archive, ECF Nos. 137, 145, 150, 152, 156, 157 and 158, and the Fox News report of the December 8 hearing"
+    extractedBy: "Claude Opus 5.5 (claude-opus-5-5), operator session 2026-12-12-session-site-230421"
+    runId: "2026-12-12-session-site-230421"
+    date: "2026-12-12"
+
+- id: PIPE-E250
+  title: "The defense: the 'dumbest thing' words first appear in the interview, after talk of one stupid night"
+  claimIds: [PIPE-C095]
+  sourceId: SRC-PIPE-ECF150-DEFENSE-SUPPRESSION-REPLY
+  direction: qualifies
+  strength: moderate
+  sourceStatement: >-
+    The agents, the reply says, "cast the events as a single lapse in judgment, and Mr. Cole adopted that theme." It quotes the transcript: Cole said "you just decided to do something stupid," and the agent answered "One stupid night." Later the agent said his family would understand he had "made one dumb mistake." Cole's first narrative answer, at Tr. 103, was "What I did that day was just the dumbest thing I’ve ever"
+  editorInference: >-
+    The words the government quotes from the jail call eight days later — the dumbest thing he had ever done — are nearly the words of his first answer after the admission, which followed the agents' talk of one stupid night and one dumb mistake. By the reply's own quotation, though, the word "stupid" was first Cole's. The call may repeat the account he gave in the interview rather than stand apart from it; it is also what a guilty man might say. Either way it is not independent of the interview. The reply does not itself discuss the call.
+  exactLocator: p. 21
+  limitations:
+    - "The defense's quotation of the transcript, which this site has not checked at Tr. 94, 99 and 103; the transcript is a scan read by eye, and its later pages await the study PIPE-R003 asks for."
+  reviewState: ai_extracted
+  origin: *o18n
+
+- id: PIPE-E251
+  title: "The jail call was played in open court on December 8"
+  claimIds: [PIPE-C095]
+  sourceId: SRC-PIPE-FOX-SUPPRESSION-HEARING
+  direction: supports
+  strength: moderate
+  sourceStatement: >-
+    "Prosecutors also played audio from a jailhouse phone call between Cole and his family, recorded just over a week after his arrest, in which he allegedly discussed the incident." "That was just the dumbest thing I’ve ever done in my life," "A male voice then interjected,"
+  editorInference: >-
+    The recording the government quoted in its brief exists and was heard in open court, so the words are no longer only the government's account of an unfiled record. The report does not give the words before them — what the brief quotes as what he did four years ago — and records the warning against talking on a recorded line, which the brief also describes.
+  exactLocator: "Fox News, December 9, 2026, paragraphs 9–10"
+  limitations:
+    - "A reporter's account of audio played in court; neither the recording nor the hearing transcript is public."
+  reviewState: ai_extracted
+  origin: *o18n
+
+- id: PIPE-E252
+  title: "Prosecutors played parts of the interview recording at the December 8 hearing"
+  claimIds: [PIPE-C045]
+  sourceId: SRC-PIPE-FOX-SUPPRESSION-HEARING
+  direction: undermines
+  strength: moderate
+  sourceStatement: >-
+    "During a hearing Tuesday, federal prosecutors played key portions of Cole’s videotaped confession regarding his alleged involvement in the Jan. 6, 2021, pipe bomb case." "The court heard testimony from FBI Special Agent Nicholas Hanak, one of the agents present during Cole's confession. Additional testimony is expected before the judge rules"
+  editorInference: >-
+    Parts of the recording have now been played in a public courtroom, so it is no longer wholly unseen; the full recording has not been released. The judge had not ruled on the motion to suppress, and more testimony was to come.
+  exactLocator: "Fox News, December 9, 2026, paragraphs 2 and 11"
+  limitations:
+    - "Which portions were played, and what the agent said, are known only as far as the report gives them."
+  reviewState: ai_extracted
+  origin: *o18n
+
+- id: PIPE-E253
+  title: "The defense: the recording is a publicly filed exhibit, and no one moved to seal it"
+  claimIds: [PIPE-C045, PIPE-C102]
+  sourceId: SRC-PIPE-ECF145-DEFENSE-MOTION-PUBLIC-ACCESS-VIDEO
+  direction: qualifies
+  strength: strong
+  sourceStatement: >-
+    "Exhibit B was publicly filed with Mr. Cole’s motion to suppress." "No one moved to seal it." "The government has told defense counsel that it objects to the defense providing the video to any third party"
+  editorInference: >-
+    The recording is a public court record kept by counsel because video cannot be filed electronically; it has not been published because the government objects to the defense handing out copies. "Not made public" is true of its distribution and not of its status.
+  exactLocator: pp. 1–2
+  reviewState: ai_extracted
+  origin: *o18n
+
+- id: PIPE-E254
+  title: "The government asks that the public see the recording only in the courthouse media room"
+  claimIds: [PIPE-C102]
+  sourceId: SRC-PIPE-ECF156-GOVT-RESPONSE-PUBLIC-ACCESS-VIDEO
+  direction: supports
+  strength: strong
+  sourceStatement: >-
+    The government asks the court to give the public access "by providing the public with the opportunity to view the video in the media room at the courthouse, with advanced notice and upon request, rather than by permitting electronic distribution of the exhibit to third parties." It cites "the potential harm to the agents" and the risk of "needlessly exposing more of the jury pool to this piece of evidence."
+  editorInference: >-
+    The government does not ask to seal the recording, and says the court could; it asks to limit how it is seen. The institution whose agents' conduct is in question asks to restrict copies of the record of that conduct. Its reasons, the agents' safety and an unbiased jury, are real interests; the court has not ruled. The transcript stays public either way.
+  exactLocator: p. 1
+  reviewState: ai_extracted
+  origin: *o18n
+
+- id: PIPE-E255
+  title: "The defense moves, under seal, to suppress the cell-site location information"
+  claimIds: [PIPE-C101, PIPE-C027]
+  sourceId: SRC-PIPE-ECF152-NOTICE-SEALED-CSLI-MOTION
+  direction: context
+  strength: moderate
+  sourceStatement: >-
+    Counsel gives notice "that he is filing under seal his Motion to Suppress CSLI and Incorporated Memorandum of Law and its exhibits." It proposes "to unseal the document, or a redacted version of the document, upon obtaining guidance from the Court regarding the content that is currently under seal."
+  editorInference: >-
+    The phone records — the strongest line against Cole as the affidavit describes it — are now challenged in court, on grounds the public cannot read. A motion to suppress usually tests how records were obtained, not whether they are accurate; whether this one also disputes what the records show is not known. The exhibits include discovery under the protective order.
+  exactLocator: p. 1
+  limitations:
+    - "The motion is sealed; its grounds are unknown."
+  reviewState: ai_extracted
+  origin: *o18n
+
+- id: PIPE-E256
+  title: "The defense quotes the subcommittee chair: two eyewitnesses described the suspect as a White male"
+  claimIds: [PIPE-C099]
+  sourceId: SRC-PIPE-ECF157-JOINT-STATUS-REPORT
+  direction: supports
+  strength: moderate
+  sourceStatement: >-
+    The defense quotes Rep. Barry Loudermilk, at the January 14, 2026 hearing, saying "the FBI operational updates note two eyewitnesses who described the gray hoodie suspect as a White male." It says the government has not produced these updates, which it calls "exculpatory as to Mr. Cole."
+  editorInference: >-
+    The chair's statement, as the defense quotes it, reports what two eyewitnesses told the FBI about the person in the grey hoodie. The defense treats the description as exculpatory; the filing does not say what the witnesses saw, from where, or when, and this site has not read the hearing record itself.
+  exactLocator: p. 2
+  limitations:
+    - "A quotation of a congressional statement describing FBI memoranda that are not public; the hearing record was not read at its source."
+    - "Eyewitness descriptions of a masked, hooded figure at night are weak evidence of anyone's appearance."
+  reviewState: ai_extracted
+  origin: *o18n
+
+- id: PIPE-E257
+  title: "The government: two of the operational updates could not be located; the witness interviews were disclosed"
+  claimIds: [PIPE-C100, PIPE-C099]
+  sourceId: SRC-PIPE-ECF157-JOINT-STATUS-REPORT
+  direction: supports
+  strength: moderate
+  sourceStatement: >-
+    "In response to the defendant’s specific reference to" operational updates noting eyewitness accounts, "the government disclosed at least 17 operational updates in August 2026 and notified the defendant that it was been unable to locate two specific updates. The government also separately disclosed the witness interview records containing the referenced identifications."
+  editorInference: >-
+    Two FBI case-file memoranda that a congressional chair has described cannot, by the government's account, be found; the interviews they summarized were produced. The government does not dispute the descriptions the chair reported. The parties agreed that the FBI and Capitol Police will produce their records by January 8, 2027 and complete production by January 15.
+  exactLocator: p. 4
+  limitations:
+    - "The government's statement; which two updates are missing, and whether copies exist elsewhere (for example, among what Congress holds), is not said."
+  reviewState: ai_extracted
+  origin: *o18n
+
+- id: PIPE-E258
+  title: "Asked by the court, both sides give their availability for a trial in spring and summer 2027"
+  claimIds: [PIPE-C057]
+  sourceId: SRC-PIPE-ECF157-JOINT-STATUS-REPORT
+  direction: qualifies
+  strength: moderate
+  sourceStatement: >-
+    "Defense counsel are available for a trial beginning during any two-week period in April, May, June, and July 2027, except that they are not available the weeks of May 3 and 31." "Government counsel are available for trial for all two-week periods between May 3, 2027, and July 30, 2027."
+  editorInference: >-
+    The report answers the court's minute order of November 30, which this site could not read. Both sides giving their availability for trial months after February 16 points to a new date, but no order setting one, or vacating the February date, was readable on December 12. The Fox News report of December 9 still gives early February.
+  exactLocator: p. 7
+  limitations:
+    - "The parties' availability, not the court's order; the docket pages refuse the reading tool."
+  reviewState: ai_extracted
+  origin: *o18n
+
+- id: PIPE-E259
+  title: "The government's account of what its inquiry into the former officer did"
+  claimIds: [PIPE-C098]
+  sourceId: SRC-PIPE-ECF158-GOVT-OPPOSITION-COMPEL-PHONE-IMAGE
+  direction: supports
+  strength: moderate
+  sourceStatement: >-
+    Beyond her interview, the searches and the polygraph, the inquiry included "conducting interviews and surveillance, obtaining subscriber records for various electronic accounts associated with" her, "and submitting footage" of her "to a podiatrist to compare her gait to that of the pipe bomber (the examiner was unable to reach any conclusion)."
+  editorInference: >-
+    The government's answer to the motion to compel, read in full, lists what the inquiry did and says it found nothing. It does not say that the FBI obtained cell-site records for her numbers, a warrant for her Apple account, her home cameras' footage or the phone she carried in 2021, and it does not deny the defense's list of those gaps. Subscriber records show who holds an account, not where a phone was. The defense's description therefore stands unanswered by the party holding the records.
+  exactLocator: p. 6
+  limitations:
+    - "Silence in an opposition is not a concession; the government may answer the specific gaps elsewhere."
+  reviewState: ai_extracted
+  origin: *o18n
+
+- id: PIPE-E260
+  title: "The government says the FBI reviewed her phone for location data that evening and gave the results to the defense"
+  claimIds: [PIPE-C088]
+  sourceId: SRC-PIPE-ECF158-GOVT-OPPOSITION-COMPEL-PHONE-IMAGE
+  direction: qualifies
+  strength: moderate
+  sourceStatement: >-
+    The FBI, it says, has reviewed her "cellphone for geolocation data from the relevant time period, and the government provided the results of that review to the defendant."
+  editorInference: >-
+    The government says it looked where the defense says it should have; it does not say in public what the review found. The result is in discovery, not in the public record, and this site draws nothing from the phone's contents about her (see dispositions).
+  exactLocator: p. 17
+  reviewState: ai_extracted
+  origin: *o18n
+
+- id: PIPE-E261
+  title: "The government offers the phone image's contents for January 4 to 6, 2021"
+  claimIds: [PIPE-C090]
+  sourceId: SRC-PIPE-ECF158-GOVT-OPPOSITION-COMPEL-PHONE-IMAGE
+  direction: context
+  strength: moderate
+  sourceStatement: >-
+    The motion "should be denied. However, notwithstanding the motion’s defects, the government is willing to provide the defendant with the contents of the cellphone image from January 4 through 6, 2021."
+  editorInference: >-
+    The government widens its offer by a day, to January 4, and opposes the rest: the whole image, or December 2020 to January 2021 and November 2025, as the defense asked. It calls the alternative-perpetrator defense baseless and says it carries no nexus to the crime. The court has not ruled.
+  exactLocator: p. 2
+  reviewState: ai_extracted
+  origin: *o18n
+
+- id: PIPE-E262
+  title: "The court authorizes the two remaining subpoenas, returnable to the court by December 14"
+  claimIds: [PIPE-C076]
+  sourceId: SRC-PIPE-ECF137-ORDER-RULE17-SUBPOENAS
+  direction: context
+  strength: strong
+  sourceStatement: >-
+    "The court grants that motion without prejudice to any future motions to quash challenging the scope of the subpoenas." "The subpoenas shall require production to the court by December 14, 2026, and any motion to quash shall be filed by the same date."
+  editorInference: >-
+    The court lets the defense serve its two remaining subpoenas, narrowed by what the government has since produced, with the records to come to the court rather than to counsel; it leaves the government's objections to their scope for any motion to quash. The defense says the records may aid an alternative-perpetrator defense. What, if anything, is produced will be known after December 14.
+  exactLocator: pp. 2–3
+  reviewState: ai_extracted
+  origin: *o18n
+
+- id: PIPE-E263
+  title: "The defense: everything he said after 12:58 p.m. must go, for delay in bringing him before a judge"
+  claimIds: [PIPE-C039]
+  sourceId: SRC-PIPE-ECF150-DEFENSE-SUPPRESSION-REPLY
+  direction: context
+  strength: moderate
+  sourceStatement: >-
+    The reply argues that "the statements recorded after 12:58 p.m., which include the government’s evidence of planning and concealment," must be suppressed for delay in presentment "whatever the Court decides about voluntariness."
+  editorInference: >-
+    A second, separate ground: six hours after the arrest, the defense says, the agents were still questioning him rather than taking him before a magistrate in the same building. If the court agreed, much of the detailed account the government relies on would be excluded at trial however voluntary it was. Exclusion would not make the account false; the question of its worth (PIPE-C040) stands either way.
+  exactLocator: p. 4
+  reviewState: ai_extracted
+  origin: *o18n
+
+- id: PIPE-E264
+  title: "The defense: the full diagnostic report was given to the government by November 24"
+  claimIds: [PIPE-C043]
+  sourceId: SRC-PIPE-ECF150-DEFENSE-SUPPRESSION-REPLY
+  direction: supports
+  strength: moderate
+  sourceStatement: >-
+    Footnote 9: "Dr. Black’s diagnostic report was provided to the government by the Court’s" November 24 deadline. "Dr. Orr’s differing view rests on a review of paper only."
+  editorInference: >-
+    The government's complaint that it had only a four-sentence letter (PIPE-E241) is answered: the defense says the evaluation itself, made over two days in December 2025, has now been produced, and the diagnosing neuropsychologist was on its witness list for the December 8 hearing. The government's expert reviewed records and the recording without examining Cole. The report is a sealed exhibit.
+  exactLocator: p. 18
+  limitations:
+    - "The report is not public; what it says is known only as the reply quotes it."
+  reviewState: ai_extracted
+  origin: *o18n

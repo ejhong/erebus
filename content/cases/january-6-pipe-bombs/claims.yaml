@@ -1380,3 +1380,48 @@
   claimType: observation
   reviewState: ai_extracted
   origin: *o17
+
+# 2026-12-12: from the filings of November 24 to December 7 (ECF Nos. 137, 145, 150,
+# 152, 156, 157 and 158) and the report of the December 8 suppression hearing. The
+# former officer is named in Nos. 137's subpoena papers, 157 and 158; this site does
+# not name her.
+
+- id: PIPE-C099
+  statement: >-
+    Cole's defense quotes the chair of a House select subcommittee as saying, at a hearing on January 14, 2026, that FBI operational updates note two eyewitnesses who described the hooded suspect as a White male.
+  theme: proceedings
+  rung: observation
+  claimType: observation
+  reviewState: ai_extracted
+  origin: &o18
+    ref: "operator session 2026-12-12: the filings of November 24 to December 7, 2026 in United States v. Cole (ECF Nos. 137, 145, 150, 152, 156, 157, 158) and the report of the December 8 suppression hearing"
+    extractedBy: "Claude Opus 5.5 (claude-opus-5-5), operator session 2026-12-12-session-site-230421"
+    runId: "2026-12-12-session-site-230421"
+    date: "2026-12-12"
+
+- id: PIPE-C100
+  statement: >-
+    The government says it has been unable to locate two of the FBI operational updates the defense asked for when it cited the eyewitness descriptions.
+  theme: proceedings
+  rung: observation
+  claimType: observation
+  reviewState: ai_extracted
+  origin: *o18
+
+- id: PIPE-C101
+  statement: >-
+    On December 4, 2026, Cole's defense filed under seal a motion to suppress the cell-site location information.
+  theme: location
+  rung: observation
+  claimType: historical
+  reviewState: ai_extracted
+  origin: *o18
+
+- id: PIPE-C102
+  statement: >-
+    The recording of Cole's interview is an exhibit filed publicly with his motion to suppress and held by his lawyers; the government asks that the public see it only in the courthouse media room rather than receive copies.
+  theme: interview
+  rung: observation
+  claimType: observation
+  reviewState: ai_extracted
+  origin: *o18

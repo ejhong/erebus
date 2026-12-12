@@ -192,3 +192,12 @@
   promptVersion: charter@e20e8d7
   aiAssisted: true
   kind: content
+
+- date: 2026-12-12
+  change: New edition edition-2026-12-12-232041, adopting a new draft assessment 2026-12-12-operator-232041 (its standing waits for the blind panel).
+  reason: "Brings the proceeding up to date from the court's own records filed between November 24 and December 7, read in the public archive, and from the one first-hand report of the December 8 suppression hearing. The defense's reply on the confession (ECF No. 150, read in full) agrees that the family's subpoenas were real and lifted after Cole talked, so PIPE-C097 rises to well supported; it argues the offer to lift them was coercion and that everything after 12:58 p.m. must go for delay in presentment (PIPE-E263); it says the full diagnostic report is now with the government (PIPE-E264); and its quotation of the transcript shows the jail call's words echo his first answer after the admission (PIPE-E250). The call was played in open court (PIPE-E251), so PIPE-C095's reasoning and treatment are rewritten, its diagnosticity lowered. The interview's video is a public exhibit whose distribution the government asks to restrict (new PIPE-C102), so PIPE-C045, that the recording has not been made public, falls to mixed. On December 4 the defense moved under seal to suppress the cell-site records (new PIPE-C101). The joint status report of December 7 records a congressional chair's statement that "
+  actor: operator (claude-opus-5-5), session 2026-12-12-session-site-230421
+  runId: 2026-12-12-session-site-230421
+  promptVersion: charter@ef51444
+  aiAssisted: true
+  kind: content
