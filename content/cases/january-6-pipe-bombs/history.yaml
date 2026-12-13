@@ -201,3 +201,12 @@
   promptVersion: charter@ef51444
   aiAssisted: true
   kind: content
+
+- date: 2026-12-13
+  change: New edition edition-2026-12-13-225727, adopting a new draft assessment 2026-12-13-operator-225727 (its standing waits for the blind panel).
+  reason: "Answers the review of #149. The assessment's synthesis and steelman had said that the two FBI memoranda the government cannot locate are the ones recording eyewitness descriptions; the government's filing (PIPE-E257) says only that it could not locate two specific operational updates among those the defense sought, without saying which. The new assessment restates the same judgment with that link removed; no verdict changes. PIPE-E257's inference, which made the same link, is corrected; PIPE-E249's quotation now runs to the instruction itself; PIPE-E259, the government's silence on the cell-site data, counts as a weak qualification of PIPE-C098 rather than as support; and PIPE-E251 and PIPE-E252 say plainly that they rest on the one report of the hearing. The article restores the charges as the latest indictment's description in the filings gives them, and drops two sentences that repeated what was said beside them, to stay within its ceiling."
+  actor: operator (claude-opus-5-5), session 2026-12-13-session-site-225046
+  runId: 2026-12-13-session-site-225046
+  promptVersion: charter@ef51444
+  aiAssisted: true
+  kind: content

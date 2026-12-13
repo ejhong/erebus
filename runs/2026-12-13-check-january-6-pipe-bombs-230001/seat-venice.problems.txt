@@ -1,0 +1,5 @@
+YAML parse failure: Implicit keys need to be on a single line at line 81, column 5:
+
+      The arithmetic is sound and anchored: the affidavit's 7:59:38 position,
+    the Peace Circle crossing at 20:01:18 confirmed by the frame-level study,
+    ^

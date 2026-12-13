@@ -1,0 +1,88 @@
+# What operator session 2026-12-13-session-site-225046 did, as its trace recorded it: the digest the workflow made on the session's machine
+# (src/engine/trace.ts), checked here (src/engine/session.ts). The session's own account of its work is its log.
+version: 1
+ended: success
+model: claude-opus-5-5
+permissionMode: dontAsk
+turns: 53
+minutes: 7.2
+usd: 2.5667
+compactions: 0
+unreadableLines: 0
+tools:
+  - tool: Grep
+    calls: 18
+    failed: 0
+    refused: 0
+  - tool: Bash
+    calls: 15
+    failed: 0
+    refused: 3
+  - tool: Edit
+    calls: 9
+    failed: 0
+    refused: 0
+  - tool: Read
+    calls: 7
+    failed: 0
+    refused: 0
+  - tool: Write
+    calls: 3
+    failed: 0
+    refused: 0
+commands:
+  - command: cd
+    calls: 3
+    failed: 0
+    refused: 1
+  - command: node scripts/site.ts stamp
+    calls: 2
+    failed: 0
+    refused: 0
+  - command: cp
+    calls: 1
+    failed: 0
+    refused: 1
+  - command: git
+    calls: 1
+    failed: 0
+    refused: 1
+  - command: git diff
+    calls: 1
+    failed: 0
+    refused: 0
+  - command: git status
+    calls: 1
+    failed: 0
+    refused: 0
+  - command: grep
+    calls: 1
+    failed: 0
+    refused: 0
+  - command: node scripts/site.ts check-quotes
+    calls: 1
+    failed: 0
+    refused: 0
+  - command: node scripts/site.ts guard-session
+    calls: 1
+    failed: 0
+    refused: 0
+  - command: node scripts/site.ts read
+    calls: 1
+    failed: 0
+    refused: 0
+  - command: node scripts/site.ts status
+    calls: 1
+    failed: 0
+    refused: 0
+  - command: npm test
+    calls: 1
+    failed: 0
+    refused: 0
+fetched: []
+read:
+  - source: storage.courtlistener.com
+    calls: 1
+    failed: 0
+filesEdited: 4
+repeatedFailures: 0

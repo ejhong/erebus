@@ -1,0 +1,76 @@
+runId: "2026-12-13-check-opus"
+model: "Opus 5.5 (Anthropic), independent check run"
+date: "2026-12-13"
+promptVersion: "check-v2"
+humanReviewed: false
+role: check
+caseAssessment:
+  verdict: well_supported
+  loadBearing: [PIPE-C027, PIPE-C020, PIPE-C026, PIPE-C075, PIPE-C031]
+  weakestLinks: [PIPE-C027, PIPE-C040, PIPE-C031]
+  synthesis: >-
+    I take the featured hypothesis to be the charged account, PIPE-C059: that Brian Cole Jr. is the person the surveillance video shows placing the devices. This grades the public evidence, not guilt. Cole is presumed innocent and has pleaded not guilty. The records that matter most are described in filings, not open to inspection.
+
+    Three lines independent of the confession carry the verdict. First, sworn purchase records show Cole buying six of the devices' component types before January 5, 2021 (C020). These include five of a 9-volt connector of which fewer than 8,000 were distributed in the United States in three years. By the prosecution's account a matching receipt was found in his home. No defense filing recorded here disputes what the records say, only what they prove. Second, a plate reader logged his car entering the area at 7:10 p.m. (C026), consistent with his own first account of driving there. Third, about seven phone sessions between 7:39 and 8:24 fit the bomber's filmed positions at the same minutes on five sectors (C027). The alibi video's own author states the plate read and the sessions as fact. Phone data alone 'may have matched' five persons of interest in 2021; what singles Cole out is the conjunction of all three lines.
+
+    The confession adds less than its length suggests. Before he said yes, the agents had named the RNC, the DNC, Folger Park, the hours, the shoes and the components (C080). No detail has yet been shown to be knowledge only the placer had (C040). The sulfur brand (C091) and the jail call played in court (C095) point the same way, but neither is independent of the interview.
+
+    The October footage is genuine congressional-release CCTV whose captions were read from the files (C073, C074). On the recorded clocks its man cannot be the bomber (C063). The misidentification account still fails at its first step:
+    - the man is identified as Cole only by relatives recognizing items the posted frames cannot resolve (C031);
+    - at 7:59:36 the phone attributed to Cole used a sector facing away from every place he was filmed (C075).
+    The account (C033) therefore needs an unexplained separation of Cole from his phone, as well as an unverified identity and an untested clock. The insider account (C052) has no record linking any insider to the devices. The gaps in the FBI's inquiry into its one named candidate (C098), and a polygraph opinion, are reasons to test, not evidence of placement.
+
+    Steelman against the verdict: almost every strong fact is one party's description of records the public has not seen. The decisive 7:59:36 fit sits at the sector's edge. A sealed motion to suppress the cell-site data is pending (C101). Two eyewitnesses described the hooded suspect as a White male (C099). The government does not dispute this, and it fits neither Cole, who is African American, nor the female officer the defense names. Race judged of a masked, gloved figure at night is weak evidence, though; that is a prior, not a record. Steelman for the verdict: a buyer of a rare part whose car, phone and own words put him on the bomber's ground at the bomber's minutes is the kind of convergence innocent coincidence rarely produces.
+
+    Sensitivity: the single record whose removal would most change the verdict is PIPE-E051, the affidavit's pairing of the 7:59:36 session with the bomber at 7:59:38. The verdict survives its removal alone, because E122 and E053 restate the same sworn pairing. It would not survive losing the phone line those records share; it would fall to provisionally_supported, carried by the purchases and the plate read. The per-camera file records for the October footage are provisional and treated as absent. What I say of the footage rests on the site's own unreplicated studies, PIPE-S004 and PIPE-S005. The tests that would settle the case are:
+    - the cameras' clocks (R001);
+    - a blind comparison of the man at Peace Circle (R009);
+    - the raw phone records (R011);
+    - a reading of the post-admission transcript for guilty knowledge (R003).
+  steelman: >-
+    Nothing in the record offers an innocent account of the purchases, and my assessment does not supply one. Before January 5, 2021, Cole bought five of a 9-volt battery connector of which fewer than 8,000 were distributed nationwide in three years. He also bought 1-by-8 pipes, end caps, white kitchen timers, red and black 14-gauge wire and steel wool. By the prosecution's account, a bag of matching pipes and end caps sat with its November 16, 2020 receipt in a closet reachable only through his bathroom. He kept buying components until August 2022. The defense has had discovery for most of 2026. It contests what these records prove, but in no filing recorded here what they say. No filing or statement recorded here, the defense's or Baker's, offers a hobby, a job or any other reason for the pattern. I hold confidence at moderate because the records are not public, and I do not explain why the party best placed to impeach them has not tried.
+claimAssessments:
+  - claimId: PIPE-C059
+    verdict: well_supported
+    confidence: moderate
+    reasoning: >-
+      Three lines independent of the confession converge on Cole as the prosecution describes them: sworn purchase records for six of the devices' component types before January 5, 2021, including five of a 9-volt connector with fewer than 8,000 U.S. units (C020); a plate read of his car entering the area at 7:10 p.m. (C026); and about seven phone sessions paired with the bomber's filmed positions at the same minutes on five sectors (C027). The alibi video's own author concedes the plate read and the sessions themselves. The confession adds less independent weight than its length, since the agents named the decisive placement details first (C080), but the jail call played in court and his pre-admission statement that he once owned the shoe model he was shown point the same way. The October footage would undercut this only if its man were shown to be Cole and its clock to match the FBI's, and at 7:59:36 the phone used a sector facing away from that man (C075). Strongest opposing consideration: almost every strong fact is the prosecution's description of records the public has not seen, the 7:59:36 fit sits at the sector's edge, and two eyewitnesses' description of a White male (C099) is unreconciled with Cole.
+  - claimId: PIPE-C063
+    verdict: well_supported
+    confidence: moderate
+    reasoning: >-
+      The claim is a bound on the recorded clocks, and its arithmetic holds: the affidavit puts the bomber at New Jersey Avenue and E Street SE at 7:59:38, PIPE-S004 reads camera 3187's file as showing the man crossing at Peace Circle from about 8:01:18 by its recorded time, and District address points put the two about 962 m apart in a straight line. That requires about 9.6 m/s for 100 seconds, faster than the fastest kilometre ever run (about 2 minutes 12 seconds); that comparison is general athletic knowledge, not a record here. A brisk walk of about 1.5 m/s takes some eleven minutes, so the clocks would have to differ by about nine. Strongest opposing consideration: the 8:01:18 reading and the 962 m distance are the site's own unreplicated measurements, the camera-3187 file record (E169) is provisional and treated as absent, and the claim says nothing about whether either clock is right, which is R001's question.
+  - claimId: PIPE-C075
+    verdict: well_supported
+    confidence: moderate
+    reasoning: >-
+      PIPE-S005 places every location where the October footage shows the man 147° to 172° off the direction of the south-facing sector the phone used at 7:59:36: behind it, outside the nominal 120° arc and outside even a ±90° band. The margin is wide enough that an error of a few tens of degrees in the sworn 'faces south' would not bring any location inside ±90°. The camera sites are fixed and the geometry is simple. Strongest opposing consideration: it is a single in-house study, the tower's siting at 200 Independence Avenue SW is not quoted in these evidence records, and the camera places come through S004 because the file records are provisional. Geometry is also not coverage: in a dense city a sector can occasionally serve a phone behind it by reflection (general radio background, not a record here), the more so as the bomber's own 7:59:38 position fits this sector only at its edge (E163).
+  - claimId: PIPE-C031
+    verdict: contradicted
+    confidence: low
+    reasoning: >-
+      The identification rests on Cole's relatives recognizing a maroon-and-gold mask, a newly gifted jacket and New Balance shoes, as Baker relays it, and on a likeness judged by eye. PIPE-S004 finds no mask colour, shoe brand or tag resolvable at the posted resolution, and the man's head about 10 by 13 pixels on camera 602, so the features the recognition rests on cannot be seen in the public frames. The recognizers are interested parties shown a man found by searching footage along Cole's own account, and that account fits him no better than the bomber (C079). Against the identification, the phone attributed to Cole, whose sessions the footage's own author accepts, used at 7:59:36 a sector facing away from every place the footage puts the man (C075). I grade it contradicted with low confidence because the contradiction is inferential: it holds only if the phone was with Cole and the sector did not serve the area behind it, and no blind comparison (R009) has been made. Strongest opposing consideration: the relatives name specific, checkable items, among them a jacket said to have been bought two weeks earlier, which a purchase record or a blind comparison could yet bear out.
+  - claimId: PIPE-C073
+    verdict: well_supported
+    confidence: moderate
+    reasoning: >-
+      PIPE-S004, under criteria frozen before the files were downloaded, finds all eight cameras among the subcommittee's posted files, each named with its recording start to the millisecond. It matches each clip to its file, seven at the captioned moment and camera 602's about 30 seconds later; Baker and Armitas independently point to the same channel, and nothing in the record supports the charge that the clips were altered. Strongest opposing consideration: the per-camera file records (E176–E179, E195) are provisional and treated as absent, so the claim rests on one in-house, unreplicated reading. Seven of the eight were matched by viewing in a browser rather than frame by frame, which is how camera 602's offset was first missed, so a like offset elsewhere is not excluded until R001's download-and-hash step is done.
+  - claimId: PIPE-C074
+    verdict: well_supported
+    confidence: moderate
+    reasoning: >-
+      PIPE-S004 finds that none of the eight original files shows a time on the image, so the video's times were added in editing. Seven equal the file's named start plus elapsed time to within a few seconds, and camera 602's is 30 seconds early; that fits Baker's own answer to critics that the times 'will sync with the original CCTV videos'. Strongest opposing consideration: the claim rests on the same single in-house study, whose per-camera records are provisional, and it shows only that the captions follow the files' clocks. Any offset in the recording system's clock passes into every caption, so this is no evidence that the times are true (R001).
+  - claimId: PIPE-C062
+    verdict: mixed
+    confidence: moderate
+    reasoning: >-
+      That Baker made this report is known only through a friendly host's written summary, not his own words. On substance it is half right. PIPE-S004 confirms the cameras and places, and that the man is on both files at about the stated window. But 20:03:32 and 20:04:02 are the two files' start times; he appears 81 to 83 seconds into them, from about 8:04:56 to 8:05:42, so the times said to be verified to the millisecond are not the times he is filmed. I grade it mixed because one part is confirmed and the other misdescribes what the files show, though the slip moves nothing material: the conflict with the bomber's timeline turns on camera 3187 at 8:01:18. Strongest opposing consideration: the misstatement may be the host's paraphrase rather than Baker's own claim, in which case his report could be accurate.
+  - claimId: PIPE-C033
+    verdict: contradicted
+    confidence: moderate
+    reasoning: >-
+      The account needs three things the record does not supply:
+      - that the man in the footage is Cole (C031, which rests on relatives' recognition of features the frames cannot resolve);
+      - that the footage's clock matches the FBI's (untested; C063 holds only on the recorded clocks);
+      - an account of where Cole's phone was, since at 7:59:36 it used a sector facing away from every place the man was filmed (C075, E165).
+      Its authors accept that the sessions occurred and argue only that the sector might reach the north-west side, which the geometry puts behind it. The account must also coexist with the purchase records and the 7:10 plate read; on this record it is contradicted, not merely unsupported. Strongest opposing consideration: on the recorded clocks the man at Peace Circle cannot be the bomber, and the same release's cam

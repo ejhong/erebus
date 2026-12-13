@@ -4185,7 +4185,7 @@
   direction: supports
   strength: moderate
   sourceStatement: >-
-    "The government created the obligation it now invokes, serving Mr. Cole’s family with federal grand jury subpoenas on the day of the arrest." "After Mr. Cole made statements, the U.S. Attorney’s Office told the agents to inform everyone served that they could"
+    "The government created the obligation it now invokes, serving Mr. Cole’s family with federal grand jury subpoenas on the day of the arrest." "After Mr. Cole made statements, the U.S. Attorney’s Office told the agents to inform everyone served that they could" — in words the reply quotes from the FBI's record of the instruction — "disregard the subpoena service."
   editorInference: >-
     The adverse party now confirms the government's account of the subpoenas and their release, citing the FBI's own record of the instruction (its sealed Exhibit H). It disputes what they mean: it says Cole did not know of the subpoenas, that the agents spoke of interviews rather than a grand jury, and that the obligation they offered to lift was one the government had created that morning. Whether that is coercive is for the court; the facts of the subpoenas are now common ground.
   exactLocator: p. 3
@@ -4227,6 +4227,7 @@
   exactLocator: "Fox News, December 9, 2026, paragraphs 9–10"
   limitations:
     - "A reporter's account of audio played in court; neither the recording nor the hearing transcript is public."
+    - "The only first-hand report of the hearing this site found; no second independent account, minute entry or transcript was readable on December 12."
   reviewState: ai_extracted
   origin: *o18n
 
@@ -4243,6 +4244,7 @@
   exactLocator: "Fox News, December 9, 2026, paragraphs 2 and 11"
   limitations:
     - "Which portions were played, and what the agent said, are known only as far as the report gives them."
+    - "The only first-hand report of the hearing this site found; no second independent account, minute entry or transcript was readable on December 12."
   reviewState: ai_extracted
   origin: *o18n
 
@@ -4316,7 +4318,7 @@
   sourceStatement: >-
     "In response to the defendant’s specific reference to" operational updates noting eyewitness accounts, "the government disclosed at least 17 operational updates in August 2026 and notified the defendant that it was been unable to locate two specific updates. The government also separately disclosed the witness interview records containing the referenced identifications."
   editorInference: >-
-    Two FBI case-file memoranda that a congressional chair has described cannot, by the government's account, be found; the interviews they summarized were produced. The government does not dispute the descriptions the chair reported. The parties agreed that the FBI and Capitol Police will produce their records by January 8, 2027 and complete production by January 15.
+    In answer to the defense's request for the operational updates noting eyewitness accounts, the government says it disclosed at least 17 updates and could not locate two specific ones; it does not say which two, so whether either records the eyewitness descriptions the chair reported is not known. It says the interview records containing the identifications were disclosed. The government does not dispute the descriptions the chair reported. The parties agreed that the FBI and Capitol Police will produce their records by January 8, 2027 and complete production by January 15.
   exactLocator: p. 4
   limitations:
     - "The government's statement; which two updates are missing, and whether copies exist elsewhere (for example, among what Congress holds), is not said."
@@ -4343,12 +4345,12 @@
   title: "The government's account of what its inquiry into the former officer did"
   claimIds: [PIPE-C098]
   sourceId: SRC-PIPE-ECF158-GOVT-OPPOSITION-COMPEL-PHONE-IMAGE
-  direction: supports
-  strength: moderate
+  direction: qualifies
+  strength: weak
   sourceStatement: >-
     Beyond her interview, the searches and the polygraph, the inquiry included "conducting interviews and surveillance, obtaining subscriber records for various electronic accounts associated with" her, "and submitting footage" of her "to a podiatrist to compare her gait to that of the pipe bomber (the examiner was unable to reach any conclusion)."
   editorInference: >-
-    The government's answer to the motion to compel, read in full, lists what the inquiry did and says it found nothing. It does not say that the FBI obtained cell-site records for her numbers, a warrant for her Apple account, her home cameras' footage or the phone she carried in 2021, and it does not deny the defense's list of those gaps. Subscriber records show who holds an account, not where a phone was. The defense's description therefore stands unanswered by the party holding the records.
+    The government's answer to the motion to compel, read in full, lists what the inquiry did and says it found nothing. It does not say that the FBI obtained cell-site records for her numbers, a warrant for her Apple account, her home cameras' footage or the phone she carried in 2021, and it does not deny the defense's list of those gaps. Subscriber records show who holds an account, not where a phone was. The defense's description therefore stands unanswered by the party holding the records. That is an absence in one brief, not a record of what the inquiry collected: it leaves the claim where the defense's description puts it, neither confirming nor denying it, and so counts here as a qualification of weak weight rather than as support.
   exactLocator: p. 6
   limitations:
     - "Silence in an opposition is not a concession; the government may answer the specific gaps elsewhere."
