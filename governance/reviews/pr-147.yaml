@@ -1,0 +1,15 @@
+# Review of #147, harvested from its pull request (src/engine/harvest.ts). Append-only.
+pr: 147
+title: "Engine pull: the planner reopens a change whose review never ran, and tells each session what still waits (aletheia#487)"
+url: https://github.com/ejhong/erebus/pull/147
+outcome: merged
+outcomeAt: 2026-11-22T18:45:05Z
+cases: []
+rounds:
+  - commit: 93e68c9c5cf30b74dc9db154e082d6ad527e94b9
+    date: 2026-11-22
+    protocol: review-v1
+    outcome: hold
+    reason: "held for a harm until answered: founder_files (the mechanical check)"
+    seats: []
+harvestedAt: 2026-12-12T23:23:33.011Z

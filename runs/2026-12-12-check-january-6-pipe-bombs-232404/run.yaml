@@ -1,0 +1,20 @@
+runId: 2026-12-12-check-january-6-pipe-bombs-232404
+verb: check
+case: january-6-pipe-bombs
+date: 2026-12-12
+model: "panel: anthropic, openai, gemini, xai, venice"
+promptVersion: check-v2
+inputHash: f48799fcd02ccdb403cf4266ec9961c5e68a400d821e0e2196f7ee56a050e998
+outcome: completed
+cost:
+  calls: 5
+  inputTokens: 595270
+  outputTokens: 182652
+  usd: 4.17721
+notes: 5 of 5 seat(s) installed
+wrote:
+  - content/cases/january-6-pipe-bombs/assessments/2026-12-12-check-opus-232404.yaml
+  - content/cases/january-6-pipe-bombs/assessments/2026-12-12-check-gpt-232404.yaml
+  - content/cases/january-6-pipe-bombs/assessments/2026-12-12-check-gemini-232404.yaml
+  - content/cases/january-6-pipe-bombs/assessments/2026-12-12-check-grok-232404.yaml
+  - content/cases/january-6-pipe-bombs/assessments/2026-12-12-check-glm-232404.yaml

@@ -1,0 +1,373 @@
+runId: "2026-12-13-check-glm"
+model: "GLM 5.3 Flash (Z.ai, via Venice), independent check run"
+date: "2026-12-13"
+promptVersion: "check-v2"
+humanReviewed: false
+role: check
+caseAssessment:
+  verdict: mixed
+  loadBearing: [PIPE-C059, PIPE-C027, PIPE-C020, PIPE-C039, PIPE-C063, PIPE-C075, PIPE-C031]
+  weakestLinks: [PIPE-C031, PIPE-C040, PIPE-C077, PIPE-C062, PIPE-C098]
+  synthesis: >-
+    The public record divides into three tiers that do not resolve into one
+    story. The first tier is the prosecution's convergent case: a plate reader
+    catch of Cole's car at 7:10 p.m. that even the challenging side concedes,
+    seven phone data sessions from 7:39 to 8:24 p.m. whose sectors the
+    challenging side also concedes as fact, purchases matching every component
+    of the devices including a 9-volt connector of which fewer than 8,000 were
+    distributed, a post-admission account now cited line-by-line to the public
+    transcript, and a jail call played in open court echoing the interview's
+    words. These lines are independent of one another and of the contested
+    confession's admissibility, and they support the charged account
+    provisionally. The second tier is the October 2026 footage: this ledger's
+    own frozen-criteria studies verified that all eight cameras in Baker's
+    video are files in the House subcommittee's release, that the on-screen
+    times were read from the originals (one caption 30 seconds early), and that
+    the geometry is sharp — the man crosses Peace Circle at 8:01:18, at least
+    960 metres from where the affidavit puts the bomber 100 seconds earlier,
+    and every place the footage puts him lies behind the sector the phone used
+    at 7:59:36. That is a real, verified geometric conflict on the clocks as
+    recorded — but its force against the charge depends entirely on the man
+    being Cole, and that identification rests on a family's recognition of a
+    mask and jacket in night footage whose frames are roughly 10 by 13 pixels
+    at the head, unconfirmed by any agency. The third tier is the insider
+    account: its one named public identification was retracted, its claimed
+    method is contradicted as shared with the October identification, and no
+    proponent has explained why Cole's phone would track the bomber's route if
+    Cole did not place the devices. The verdict is mixed because the two
+    strongest lines point in opposite directions and neither has been settled
+    by a test both sides accept: the footage's clock anchor and the man's
+    identity are untested, the confession's suppression is undecided, and the
+    subpoenaed January 5 media were not yet produced. Sensitivity: remove
+    PIPE-E158 — the finding that all eight cameras match their posted files —
+    and the footage challenge loses its verified anchor; the mixed verdict
+    would not survive unchanged and would move toward provisionally_supported
+    for the charged account, since the challenge would then rest on an
+    unprovenanced video and weak identifications. Conversely, if the man were
+    blind-identified as Cole with the clocks anchored, the mixed verdict would
+    collapse the other way.
+  steelman: >-
+    For the challenge to the charge: two eyewitnesses described the hooded
+    suspect to the FBI as a White male, per the subcommittee chair quoted in
+    ECF No. 157, while Cole is a Black man — the only contemporaneous
+    description of the bomber's appearance not filtered through the FBI's
+    reconstruction — and the government concedes it cannot locate two of the
+    operational updates carrying those notes, while the interview records it
+    did disclose are not public. No assessment on this record can test what the
+    witnesses saw, from where, or when. Alongside it: the roughly nine-minute
+    clock offset that would reconcile the Peace Circle crossing with the
+    affidavit's timeline has never been excluded by an absolute anchor tying
+    camera 3187's clock to the cameras that recorded the bomber.
+claimAssessments:
+  - claimId: PIPE-C059
+    verdict: provisionally_supported
+    confidence: moderate
+    reasoning: >-
+      Independent lines converge: the plate-reader record (conceded by the
+      challenging side), seven phone sessions tracking the bomber's route on
+      five sectors, purchases of every device component including a rare
+      connector, the detailed post-admission account, and the jail call played
+      in court. The strongest opposing consideration is the October footage:
+      verified as to source and as-recorded clocks, it puts a man a kilometre
+      from the bomber's position at the same minute, and if that man is Cole
+      the phone and route account cannot stand as described — but his
+      identification rests on interested recognition at ~10x13-pixel
+      resolution, and the confession's admissibility is undecided.
+  - claimId: PIPE-C063
+    verdict: well_supported
+    confidence: moderate
+    reasoning: >-
+      The arithmetic is sound and anchored: the affidavit's 7:59:38 position,
+    the Peace Circle crossing at 20:01:18 confirmed by the frame-level study,
+    and roughly 960 metres between them that no human covers in 100 seconds.
+      The strongest opposing consideration is the claim's own escape route: a
+      nine-minute-plus offset between camera 3187's clock and the affidavit's
+      cameras is not excluded by any absolute anchor, and the single
+      cross-clock check (camera 794's hooded figure at 19:57) depends on that
+      figure being the bomber.
+  - claimId: PIPE-C075
+    verdict: well_supported
+    confidence: moderate
+    reasoning: >-
+      The geometry rests on the affidavit's sworn sector directions and the
+      District's own address points, computed under criteria frozen before
+      reading, and a 147-to-172-degree offset places the man's locations well
+      outside even a generous 90-degree band. The strongest opposing
+      consideration is the affidavit's own caveat that a sector's actual
+      coverage varies day to day; the night's real pattern and the FBI's
+      drive-test maps are not public.
+  - claimId: PIPE-C031
+    verdict: weakly_supported
+    confidence: low
+    reasoning: >-
+      The support is a mask and jacket the family recognized, relayed by an
+      advocate, plus a by-eye likeness from frames in which the head is about
+      10 by 13 pixels — too few for any facial comparison, as the ledger's own
+      measurement records. The strongest opposing consideration to my verdict
+      is that no one has produced evidence the man is someone else either;
+      neither FBI nor DOJ has confirmed the identification, and Cole's own
+      first account neither corroborates nor conflicts with it.
+  - claimId: PIPE-C073
+    verdict: well_supported
+    confidence: moderate
+    reasoning: >-
+      The frame-level study found every named camera among the posted files
+      and each clip matching its original, seven at the labeled moment and
+      camera 602's 30 seconds after, which also vindicates Baker's provenance
+      claim. The strongest opposing consideration is that the finding rests on
+      one study, with seven of the eight originals viewed in a browser rather
+      than downloaded and hashed.
+  - claimId: PIPE-C074
+    verdict: well_supported
+    confidence: moderate
+    reasoning: >-
+      The study shows no original carries a burned-in time, and seven captions
+      equal the file-name start time plus elapsed time to within seconds, with
+      camera 602's 30 seconds early — so the critics were right that times were
+      added and wrong that they were invented. The strongest opposing
+      consideration is that this verifies internal consistency among the
+      Capitol cameras' clocks, not that those clocks were correct in any
+      absolute sense.
+  - claimId: PIPE-C062
+    verdict: mixed
+    confidence: low
+    reasoning: >-
+      Baker did make the report as stated, and his camera numbers and places
+      check out against the release. The strongest opposing consideration is
+      that the substance is partly wrong: the study shows 20:03:32 to 20:04:02
+      are the files' start times, with the man appearing about 83 seconds in,
+      so the claim that the files verify his presence "to the millisecond"
+      mischaracterizes what the files show.
+  - claimId: PIPE-C033
+    verdict: weakly_supported
+    confidence: low
+    reasoning: >-
+      The account inherits the weakness of its premises: the man's identity is
+      weakly supported and his presence "at exactly the same time" was never
+      documented with timestamps in the original post. The strongest opposing
+      consideration is the phone: its sessions tracking the bomber's route are
+      conceded by the account's own authors, and no explanation of where the
+      phone was has been offered, so the account survives only if the man is
+      Cole and the phone was not with him.
+  - claimId: PIPE-C079
+    verdict: well_supported
+    confidence: moderate
+    reasoning: >-
+      The frozen-coding rule was set before the transcript was read, and its
+      finding is a genuine null result: none of Cole's own specific details is
+      checkable against either record and none conflicts with either. The
+      strongest opposing consideration is that absence of checkable detail
+      cannot distinguish an honest vague memory from a fabricated one, so the
+      study bears on neither identification positively.
+  - claimId: PIPE-C027
+    verdict: well_supported
+    confidence: high
+    reasoning: >-
+      The claim as stated is about what the affidavit documents, and the
+      affidavit read in full bears it out: seven sessions, each paired with the
+      person's video position at the same minutes. The strongest opposing
+      consideration is that "consistent with" a sector is a wedge of roughly
+      120 degrees, the fit at 7:59:36 is at the sector's edge, and the raw
+      records and drive-test maps are not public — though the challenging side
+      concedes the sessions themselves.
+  - claimId: PIPE-C101
+    verdict: well_supported
+    confidence: moderate
+    reasoning: >-
+      The notice of filing is the court record itself: the motion to suppress
+      the cell-site location information was filed under seal on December 4,
+      2026. The strongest opposing consideration is that its grounds are
+      unknown, and a suppression motion ordinarily tests how records were
+      obtained rather than what they show, so its bearing on the data's
+      accuracy is not established.
+  - claimId: PIPE-C026
+    verdict: well_supported
+    confidence: high
+    reasoning: >-
+      The record is documented in the prosecution's sworn filing and, decisively,
+      conceded by the challenging side's own account ("Cole passed an LPR at
+      7:10pm"). The strongest opposing consideration is that a plate reader
+      records a vehicle, not its driver; that Cole was driving is an inference,
+      though one he is reported to have confirmed.
+  - claimId: PIPE-C040
+    verdict: weakly_supported
+    confidence: low
+    reasoning: >-
+      The confession contains abundant detail, but the transcript reading shows
+      the agents had named the components, the park, the hours and the shoes
+      before the admission, and the FBI had publicly pointed to Folger Park in
+      2021; the one detail the prosecution says its records confirm (the sulfur
+      brand) has unestablished provenance and the purchase predates the events
+      by three years. The strongest opposing consideration is that the
+      post-waiver pages have not been systematically read for who first named
+      each detail, so a genuinely uniques-knowledge detail may yet exist in
+      them.
+  - claimId: PIPE-C091
+    verdict: well_supported
+    confidence: moderate
+    reasoning: >-
+      The claim is stated as the prosecution's description, and the brief
+      documents both halves: the January 14, 2018 card purchase and the brand
+      named at Tr. 104-105 of the public transcript. The strongest opposing
+      consideration is that the card records are not public, the brief does not
+      say who first named the brand, and sulfur dust is a common garden
+      product, so the match's evidentiary weight is modest even if accurate.
+  - claimId: PIPE-C080
+    verdict: well_supported
+    confidence: moderate
+    reasoning: >-
+      The transcript reading, done under criteria frozen before the pages were
+      read, shows the agents supplied the RNC/DNC area, Folger Park, the time
+      window and the shoes before Cole said yes, while he had described his
+      parking place in his own words beforehand — a finding the government's
+      own brief confirms for the components. The strongest opposing
+      consideration is that the reading was done by eye from an untexted scan
+      by one party and has not been independently re-checked line by line.
+  - claimId: PIPE-C082
+    verdict: well_supported
+    confidence: moderate
+    reasoning: >-
+      The split roadway around the park is confirmed in two independent
+      official datasets, the Census Bureau's named roads and the District's
+      centerlines, and the description was given before any agent named a park.
+      The strongest opposing consideration is that the words name no street, a
+      divided road around a park is not unique, and the FBI had told the public
+      in 2021 that the bomber seemed to operate from around Folger Park, so the
+      fit excludes little.
+  - claimId: PIPE-C039
+    verdict: well_supported
+    confidence: high
+    reasoning: >-
+      The claim as stated is attribution — what the prosecution says Cole
+      described — and it is documented consistently across the detention memo,
+      the suppression opposition with transcript citations, and the first
+      account both sides agree on. The strongest opposing consideration bears
+      on weight rather than the fact of the account: the defense argues the
+      agents supplied the narrative's heart, so the description's truth is a
+      separate, undecided question.
+  - claimId: PIPE-C041
+    verdict: well_supported
+    confidence: high
+    reasoning: >-
+      What was once the defense's characterization is now common ground: the
+      government's own brief concedes the agents minimized ("the Reid
+      approach"), linked truthfulness to sparing his family the trip, and
+      emphasized the evidence, quoting the same transcript passages the
+      defense's expert cites. The strongest opposing consideration is that the
+      claim's legal meaning — whether this was coercive — is contested and for
+      the court; the observation itself is not.
+  - claimId: PIPE-C095
+    verdict: well_supported
+    confidence: moderate
+    reasoning: >-
+      The call is documented in the government's brief and was played in open
+      court, reported first-hand, so the words no longer rest on one party's
+      account of an unseen recording. The strongest opposing consideration is
+      the defense's showing that the words echo the agents' "one stupid night"
+      framing from the interview itself, making the call corroboration of the
+      confession rather than independent evidence, and the recording remains
+      non-public.
+  - claimId: PIPE-C102
+    verdict: well_supported
+    confidence: high
+    reasoning: >-
+      Both filings agree on the facts: the recording was publicly filed as
+      Exhibit B with the motion to suppress, is held by counsel, no one moved
+      to seal it, and the government asks that the public view it only in the
+      courthouse media room rather than receive copies. The strongest opposing
+      consideration is that the government's restriction proposal is unruled,
+      so the distribution question remains open.
+  - claimId: PIPE-C020
+    verdict: well_supported
+    confidence: high
+    reasoning: >-
+      The affidavit read in full itemizes each component purchase with dates
+      and vendors, and the defense's filing disputes what the purchases prove,
+      not that they occurred. The strongest opposing consideration is that the
+      bank and card records themselves are not public, so every specific rests
+      on the FBI's description of them.
+  - claimId: PIPE-C099
+    verdict: well_supported
+    confidence: moderate
+    reasoning: >-
+      The claim as stated is about what the defense quoted the chair saying,
+      and the joint status report documents the quotation while the
+      government's response does not dispute the chair's description and says
+      the witness interview records were disclosed. The strongest opposing
+      consideration is that the underlying operational updates are not public,
+      two cannot be located, and eyewitness descriptions of a masked, hooded
+      figure at night carry little identifying weight regardless.
+  - claimId: PIPE-C036
+    verdict: well_supported
+    confidence: high
+    reasoning: >-
+      The retraction is a public act of the publisher, stated alike by the
+      government's brief citing press reporting and by independent coverage.
+      The strongest opposing consideration is that a retraction is a
+      publisher's act, not a finding that the identification was wrong — Blaze
+      Media contests the defamation claims and no court has decided them.
+  - claimId: PIPE-C085
+    verdict: contradicted
+    confidence: moderate
+    reasoning: >-
+      The record shows the two identifications used different methods: the
+      retracted November 2025 report claimed a quantified software gait match
+      of 94-98 percent, while the October identification began, by Baker's own
+      account, with a mask and family recognition and offers no gait analysis
+      of the man at all. The strongest opposing consideration is that both
+      methods are unpublished and untested, so the contrast shows they are not
+      the same method without vindicating either.
+  - claimId: PIPE-C052
+    verdict: contradicted
+    confidence: low
+    reasoning: >-
+      No evidentiary record supports the account: the identification that named
+      a suspect was retracted, Baker's certainty is assertion without released
+      evidence, and the phone data tracking the bomber's route across five
+      sectors counts against any account in which Cole did not place the
+      devices. The strongest opposing consideration is that the phone records
+      are the government's description of non-public data under challenge in a
+      sealed suppression motion, so the contradiction is strong in direction
+      but rests on unexamined records.
+  - claimId: PIPE-C086
+    verdict: well_supported
+    confidence: high
+    reasoning: >-
+      Both parties agree on the fact: the defense's own filings call it an
+      "alternative-perpetrator defense," the government's briefs describe the
+      same theory, and the pretrial order anticipates a motion to exclude
+      alternative-perpetrator evidence. The strongest opposing consideration is
+      that pursuing a defense is not evidence the theory is true — the claim is
+      about the defense's conduct, and it is established as such.
+  - claimId: PIPE-C098
+    verdict: provisionally_supported
+    confidence: low
+    reasoning: >-
+      The claim as stated is the defense's description of the government's
+      discovery, documented with citations to the government's own
+      correspondence, and the government's opposition lists other steps without
+      denying the specific gaps — including no statement that cell-site data
+      for her numbers was obtained. The strongest opposing consideration is
+      that silence in an opposition is not a concession, the records are not
+      public, and the government says it reviewed the phone for location data,
+      so the description remains one party's account of unexamined records.
+  - claimId: PIPE-C076
+    verdict: well_supported
+    confidence: high
+    reasoning: >-
+      The joint status report documents the requests, the PDF-only production
+      of 223 text messages, and the government's relevance position, and the
+      court's November 24 order authorizing the remaining subpoenas is the
+      court's own record. The strongest opposing consideration is that what,
+      if anything, the subpoenaed records contain was unknown as of the
+      December 14 return date.
+  - claimId: PIPE-C077
+    verdict: weakly_supported
+    confidence: low
+    reasoning: >-
+      The only support is the breakdown's own captions, in a different caption
+      style, with no camera numbers, source or clock shown — the ledger's study
+      notes exactly this. The strongest opposing consideration is that the
+      clips may yet check out against the release's files; nothing currently
+      contradicts them, but nothing verifies them either.
+</arg_value>

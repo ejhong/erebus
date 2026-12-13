@@ -1,0 +1,72 @@
+# Review of #146, harvested from its pull request (src/engine/harvest.ts). Append-only.
+pr: 146
+title: "J6 pipe bombs: the government's answer on the confession (it concedes the tactics, points to one detail it says records confirm), and the defense's account of what the FBI never collected on the forme"
+url: https://github.com/ejhong/erebus/pull/146
+outcome: merged
+outcomeAt: 2026-11-17T17:48:31Z
+cases:
+  - january-6-pipe-bombs
+rounds:
+  - commit: d88767d0e7c411082b748b399b9d50f2663b408f
+    date: 2026-11-17
+    protocol: review-v1
+    outcome: publish
+    reason: 4 of 4 reviewers judge it better; no harm flagged
+    seats:
+      - seat: openai
+        label: GPT-5.6 Sol (OpenAI)
+        model: gpt-5.6-sol
+        verdict: better
+        harm: null
+        notes:
+          - "Article, end of “New: the government answers the challenge to the confession”: replace “The defense has not yet replied, and the court has not ruled” with “No defense reply or ruling was readable in the public archive by November 17.” The operator could not inspect the docket and several later ECF numbers returned 404, so the categorical procedural statement outruns the search."
+          - "Article, first new-section bullet heading: change “It points to one detail his records confirm” to “It says his records confirm one detail.” The body and PIPE-C091 correctly treat the card-record match as the prosecution’s description of records not public, and the heading should preserve that attribution."
+          - "PIPE-R003 / PIPE-C091: complete the frozen review of Tr. 104–105 first and update the article and claim treatment on whether Cole or an agent first named Lilly Miller sulfur dust; that distinction determines whether the detail is independent knowledge or merely agreement with information supplied during questioning."
+        summary: The change substantially updates the case with the government’s suppression opposition, including its concessions about interrogation tactics and distress, its newly asserted corroboration and forensic records, and the defense’s account of gaps in the inquiry into the unnamed former officer. It presents both parties’ claims with generally careful attribution, keeps nonpublic records provisional, updates procedure, and preserves the presumption of innocence. A categorical statement about the absence of a reply or ruling should be narrowed to what was actually visible in the archive, but the overall account is markedly more current, balanced, and informative.
+        cost:
+          inputTokens: 38866
+          outputTokens: 2743
+          usd: 0.210324
+      - seat: gemini
+        label: Gemini 3.8 Flash (Google)
+        model: gemini-3.8-flash
+        verdict: better
+        harm: null
+        notes:
+          - "PIPE-R003: Pre-register and conduct the examination of Tr. 104–105 to resolve whether the sulfur dust brand was volunteered by Cole or first introduced by interrogating agents."
+          - "PIPE-C094 / PIPE-C095: Follow for the defense's forthcoming reply on the motion to suppress to capture its response to the OS reinstallation and the context of the December 12 jail call."
+          - "PIPE-R012 / Procedural docket: Monitor for the district court's orders resolving ECF No. 128 (motion to compel the phone image) and ECF No. 129 (pretrial schedule modification), as well as the conflicts counsel proceedings."
+        summary: This change incorporates key recent docket filings in United States v. Cole, notably the government's opposition to suppression (ECF No. 130) and the defense's motion to compel discovery regarding the former officer (ECF No. 128). It accurately integrates the government's concessions regarding interrogation tactics, adds new prosecution claims with appropriate provisional caveats, and updates claim ratings and research cruxes while strictly preserving living-person safeguards. The updates leave the case significantly more current, thorough, and evidentially balanced.
+        cost:
+          inputTokens: 44444
+          outputTokens: 1091
+          usd: 0.037424
+      - seat: xai
+        label: Grok 4.5 (xAI)
+        model: grok-4.5
+        verdict: better
+        harm: null
+        notes:
+          - "PIPE-R003 / PIPE-C040–C091: register the frozen post-admission transcript study and begin at Tr. 104–105 to establish who first named the Lilly Miller sulfur brand; that single fact decides most of what C091 is worth and is already correctly queued as the confession crux."
+          - "PIPE-C093 / article ‘new assertions’ bullet: in the reader-facing text, state that the brief does not say how the 2012 “Brian” profile on a drive from a family member’s room is tied to Cole—the claim/evidence notes already carry this, but the article bullet can still be read as attributing the searches to him."
+          - When the defense reply to ECF No. 130 and any order on ECF Nos. 128–129 appear, regrade C091–C097 and C098 against the answer rather than leaving the government’s unexamined-record assertions as the last word.
+        summary: "The change brings the live prosecution current with the government’s full November 13 suppression opposition and the defense’s November 2 motion to compel, adding attributed claims and evidence, upgrading the conceded distress finding, keeping non-public forensic and jail-call assertions provisional, and fixing the #141 polygraph and “no contrary record” wording. Living-persons care is real: the former officer stays unnamed, phone-content insinuations are withheld with a reopen path, and private family detail is cut back. For a reader seeking the truth the ledger is more current, fairer to both sides, and clearer about what remains unexamined, with nothing material lost, so the verdict is better."
+        cost:
+          inputTokens: 40105
+          outputTokens: 351
+          usd: 0.082431
+      - seat: venice
+        label: GLM 5.3 Flash (Z.ai, via Venice)
+        model: z-ai-glm-5-3-flash
+        verdict: better
+        harm: null
+        notes:
+          - "PIPE-R013: the statusNote was extended on 2026-11-17 (the note itself says so), but statusBy and statusDate still read '2026-11-01-session-site-141624' and '2026-11-01'. Update them to the 2026-11-17 session so the provenance of the scope note is reconstructible."
+          - "The blind panel split on the case verdict — three seats 'Well supported' against the draft's 'Provisionally supported' — appears only in the run records. Per AGENTS §3.15, where the seats part should be visible to the reader: surface this split as a contested standing on the case page (or the changelog entry), not just the raw seat list in governance files."
+          - "The condensation dropped some shading that carried weight: 'the prosecution says he wore gloves and wiped the devices down' (PIPE-C025), 'neither device fired in the sixteen hours it lay out' (PIPE-C008), and that how the phone data used against Cole was kept and recovered is not public (PIPE-C029). Also, the clock paragraph no longer names camera 3187's clock as the unmeasured one the nine-minute inference rests on. If these survive only in claim records, fine; but restore the camera id and the briefest form of the others if budget allows."
+        summary: "The change brings the J6 pipe-bomb case up to date from the court's own records: the government's suppression opposition (ECF 130) is read in full and its concessions, the sulfur-brand assertion, the new forensic claims and the jail call are entered as attributed, provisionally graded claims — including the exculpatory half of the jail-call footnote — and the defense's motion to compel (ECF 128) is entered as the defense's description of non-public discovery. Everything about the former officer stays unnamed, and the insinuating phone-content passages of ECF 128 are deliberately withheld with the omission recorded. Prior review notes on the polygraph wording and R013's scope are answered concretely; nothing true appears lost, the trims are within the word ceiling, and no fabrication or living-persons harm is visible. Better: a more current, better-attributed ledger with the disagreement on both sides shown honestly."
+        cost:
+          inputTokens: 40657
+          outputTokens: 2475
+          usd: 0.007336
+harvestedAt: 2026-12-12T23:23:33.011Z

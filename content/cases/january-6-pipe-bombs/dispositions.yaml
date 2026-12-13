@@ -95,3 +95,87 @@
   reopenIf: "A court ruling, or an examiner's report filed in the case, makes a finding about what the image shows."
   by: "2026-11-17-session-site-165252"
   date: "2026-11-17"
+
+- key: "url:storage.courtlistener.com/recap/gov.uscourts.dcd.288125/gov.uscourts.dcd.288125.141.0.pdf"
+  kind: source
+  disposition: excluded
+  observed: "Defendant's motion for an order authorizing the court reporter to provide the transcript of the November 24, 2026 ex parte hearing to defense counsel (ECF No. 141, filed 12/02/26)"
+  reason: >-
+    Read 2026-12-12 in full (3 pages). It shows only that the court held an
+    ex parte hearing by video on November 24; its subject is not stated, and
+    guessing it (the conflicts waiver is one possibility) would be inference
+    without a record.
+  reopenIf: "An order or filing says what the November 24 hearing concerned."
+  by: "2026-12-12-session-site-230421"
+  date: "2026-12-12"
+
+- key: "url:storage.courtlistener.com/recap/gov.uscourts.dcd.288125/gov.uscourts.dcd.288125.142.0.pdf"
+  kind: source
+  disposition: excluded
+  observed: "Government's notice of errata (ECF No. 142, filed 12/04/26)"
+  reason: >-
+    Read 2026-12-12 in full (1 page). The government corrects its statement
+    (ECF No. 132 at 40; ECF No. 111 at 2) that the arresting agents knew Cole
+    "had a registered firearm": it says they knew a family member held a
+    concealed-carry permit, and that Cole had a Virginia concealed-carry
+    permit on him when arrested. A corrected official account, noted as such,
+    but it concerns how the arrest was planned, not who placed the devices or
+    whether the interview was coercive.
+  reopenIf: "The defense relies on the corrected statement in the suppression litigation, or the court does."
+  by: "2026-12-12-session-site-230421"
+  date: "2026-12-12"
+
+- key: "url:storage.courtlistener.com/recap/gov.uscourts.dcd.288125/gov.uscourts.dcd.288125.144.0.pdf"
+  kind: source
+  disposition: excluded
+  observed: "Defendant's witness list for the December 8, 2026 suppression hearing (ECF No. 144, filed 12/04/26)"
+  reason: >-
+    Read 2026-12-12 in full (5 pages). It lists the defense's false-confession
+    expert and the neuropsychologist who diagnosed Cole, an hour each on
+    direct. Context only; what they said at the hearing is not yet in any
+    readable record.
+  reopenIf: "The hearing transcript, or a report of their testimony, becomes readable."
+  by: "2026-12-12-session-site-230421"
+  date: "2026-12-12"
+
+- key: "url:10bmnews.com/dc-pipe-bomb-suspect-fights-to-toss-confession-as-prosecutors-play-fbi-interview/"
+  kind: source
+  disposition: duplicate
+  as: SRC-PIPE-FOX-SUPPRESSION-HEARING
+  observed: "A copy of the Fox News report of the December 8 hearing, reposted December 9, 2026"
+  reason: >-
+    Read 2026-12-12: the same text as the Fox News report, with Fox's own
+    prompts left in. Other pages found by search (political.org, wisevoter,
+    finwire, internewscast) carry the same account; one report, not many.
+  reopenIf: "Never: cite the original."
+  by: "2026-12-12-session-site-230421"
+  date: "2026-12-12"
+
+- key: "text:the odni memorandum about the former officer, as her civil complaint describes it"
+  kind: claim
+  disposition: excluded
+  observed: "The joint status report of December 7 (ECF No. 157, pp. 2–3) describes, from the former officer's own defamation complaint, an unfinished intelligence-office memorandum about the allegation against her, and the defense's request for it and for a search of CIA records."
+  reason: >-
+    It concerns an uncharged person and a document no party has produced; the
+    government says its efforts to obtain it have yielded nothing relevant and
+    helpful. Published, the account would amplify the accusation against her
+    without adding a record (AGENTS.md, living persons). The request is a
+    discovery dispute the court has not ruled on.
+  reopenIf: "The memorandum is produced or described in an order, or the court rules on the request."
+  by: "2026-12-12-session-site-230421"
+  date: "2026-12-12"
+
+- key: "text:the government's account of the former officer's interview, demeanour and circumstances in ecf no. 158"
+  kind: claim
+  disposition: excluded
+  observed: "The government's opposition of December 7 (ECF No. 158, pp. 3–8) describes the former officer's November 2025 interview, her demeanour, her employment and family circumstances, her partner's statement, and each record of the evening it says it gave the defense."
+  reason: >-
+    The records that bear on the evidence are already recorded from the
+    government's earlier brief (PIPE-C088: the home video at 7:37 p.m.; the
+    work records). Her demeanour, her family and her partner's name bear on
+    nothing a reader needs to weigh the account, and she is an uncharged
+    private person. What the opposition says the inquiry did is recorded
+    (PIPE-E259, PIPE-E260).
+  reopenIf: "A court finds on the alibi records, or they become public."
+  by: "2026-12-12-session-site-230421"
+  date: "2026-12-12"

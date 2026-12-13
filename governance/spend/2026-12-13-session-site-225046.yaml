@@ -1,0 +1,12 @@
+# What operator session 2026-12-13-session-site-225046 cost, as Claude Code reported it (src/engine/session.ts).
+- date: 2026-12-13
+  runId: 2026-12-13-session-site-225046
+  verb: session
+  case: site
+  model: claude-opus-5-5
+  calls: 1
+  inputTokens: 78
+  outputTokens: 54862
+  cacheReadTokens: 3513824
+  cacheWriteTokens: 153267
+  usd: 2.5666518000000003

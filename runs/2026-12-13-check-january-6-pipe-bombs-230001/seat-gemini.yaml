@@ -1,0 +1,169 @@
+runId: "2026-12-13-check-gemini"
+model: "Gemini 3.8 Flash (Google), independent check run"
+date: "2026-12-13"
+promptVersion: "check-v2"
+humanReviewed: false
+role: check
+caseAssessment:
+  verdict: well_supported
+  loadBearing:
+    - PIPE-C027
+    - PIPE-C020
+    - PIPE-C075
+    - PIPE-C026
+    - PIPE-C059
+  weakestLinks:
+    - PIPE-C040
+    - PIPE-C031
+    - PIPE-C033
+    - PIPE-C052
+  synthesis: >-
+    Evaluating the ledger strictly on its admissible and non-provisional evidence reveals that the charged account—that Brian Cole Jr. constructed and placed the pipe bombs outside the DNC and RNC on January 5, 2021—is well supported by a convergence of independent physical, spatial, and technical records that do not rely on his contested custodial confession. Proponents of the defense point to serious interrogation defects, including documented minimization, implied leniency, the tactical use of family subpoenas, and the fact that agents supplied key operational details (locations, times, Folger Park, components, shoes) before Cole admitted guilt. Furthermore, the October 2026 Capitol CCTV footage shows a man crossing Peace Circle at 8:01:18 p.m., which kinematic analysis demonstrates cannot be reconciled with the bomber's sworn 7:59:38 p.m. location at New Jersey Avenue and E Street SE without an impossible sprint or a nine-minute clock disparity. However, this alibi collapses upon technical examination: the identification of that figure as Cole rests entirely on subjective recognition of generic clothing by interested family members from pixel-starved surveillance where the head spans only 10 by 13 pixels. Decisively, at 7:59:36 p.m., Cole's mobile phone connected to a south-facing cellular sector on Independence Avenue; all locations in the October footage lie 147 to 172 degrees behind that antenna, meaning that if Cole were the man at Peace Circle, his phone was simultaneously moving along the bomber's path without him. The prosecution's case is anchored by Cole's vehicle entering D.C. at 7:10 p.m. via license plate reader, seven cell data sessions matching the bomber's path across five sectors, purchase records for all device components—including an uncommon 9-volt battery connector with fewer than 8,000 units distributed nationally—and the physical seizure of matching pipes, end caps, and wiring from his residence. The alternative insider hypothesis lacks affirmative evidence, originating from a retracted report. In terms of sensitivity, the single evidence record whose removal would most change this case verdict is PIPE-E051 (pairing Cole's cellular sessions to the bomber's locations across sectors). Without this precise spatial-temporal alignment, the remaining circumstantial purchase evidence and compromised confession would leave the charged account only provisionally supported.
+  steelman: >-
+    Proponents of the prosecution rightly point to Cole's recorded December 12, 2025 jailhouse call stating that what he did four years ago was the dumbest thing in his life, and his specific unprompted naming of Lilly Miller sulfur dust matching his 2018 purchase, neither of which our assessment can attribute to interrogation contamination.
+claimAssessments:
+  - claimId: PIPE-C059
+    verdict: well_supported
+    confidence: moderate
+    reasoning: >-
+      The charge is supported by multiple converging lines of independent evidence: an uncontested plate-reader hit placing Cole's car entering Washington at 7:10 p.m., seven cellular data sessions tracking the bomber's route across five sectors, purchase records for all device components including a rare 9-volt connector, and matching physical materials seized from his closet. The competing CCTV alibi at Peace Circle fails on identification and directly contradicts the south-facing cell sector serving his phone at 7:59 p.m. The strongest opposing consideration is that primary surveillance videos, raw cell-site logs, and the complete interrogation video remain unreleased and subject to active pretrial suppression litigation.
+  - claimId: PIPE-C063
+    verdict: well_supported
+    confidence: high
+    reasoning: >-
+      Kinematic and geographic calculations establish that covering the 962 meters between New Jersey Avenue & E Street SE and Peace Circle in the 100 seconds elapsed on the recorded clocks requires a sustained speed of 9.6 meters per second, exceeding world-record running pace. At a normal brisk walk, traversing this route takes approximately eleven minutes, requiring a clock offset of nine minutes or more between camera 3187 and the FBI's timeline. The strongest opposing consideration is the possibility that the individual utilized vehicular transport between the two points, though no transit evidence supports this.
+  - claimId: PIPE-C075
+    verdict: well_supported
+    confidence: high
+    reasoning: >-
+      Study PIPE-S005 demonstrates that the sector serving Cole's phone at 7:59:36 p.m. faced south from 200 Independence Avenue SW, whereas every location where the October CCTV footage places the walking figure lies 147 to 172 degrees off that azimuth. This places the figure far behind the sector's nominal 120-degree beam and outside even a plus-or-minus 90-degree side lobe. The strongest opposing consideration is the argument that cellular radio signals can occasionally reflect or propagate behind a tower structure in dense urban environments.
+  - claimId: PIPE-C031
+    verdict: weakly_supported
+    confidence: moderate
+    reasoning: >-
+      The identification of the figure in the October 2026 footage as Cole relies exclusively on informal assertions by his family recognizing a homemade mask and jacket, alongside subjective visual comparisons by commentators. Analysis in study PIPE-S004 confirms that the native video resolution (704x528) renders the subject's head at roughly 10 by 13 pixels, making facial features, clothing tags, and shoe branding impossible to objectively discern. The strongest opposing consideration is the family's familiarity with Cole's distinctive gait, posture, and wardrobe items.
+  - claimId: PIPE-C073
+    verdict: well_supported
+    confidence: high
+    reasoning: >-
+      Systematic cataloging in study PIPE-S004 established that all eight camera files appearing in the Baker/Armitas video correspond directly to raw Capitol Police surveillance recordings published on Rumble by the House Subcommittee on Oversight. Each video excerpt matches the official file frame-by-frame, with seven matching the exact captioned time and camera 602 appearing 30 seconds later. The strongest opposing consideration was initial commentary suggesting the clips might have been fabricated or generated via generative AI, which technical verification conclusively refutes.
+  - claimId: PIPE-C074
+    verdict: well_supported
+    confidence: high
+    reasoning: >-
+      Direct inspection of the congressional CCTV recordings confirms that the native camera feeds contain no embedded on-screen timestamps. The timestamps in the October 2026 video were added during video editing and correspond to the start time recorded in each file's metadata plus the elapsed playback duration to within a few seconds for seven of the cameras. The strongest opposing consideration is the 30-second discrepancy on camera 602, where the captioned time reflects an earlier offset showing a different pedestrian.
+  - claimId: PIPE-C062
+    verdict: established
+    confidence: high
+    reasoning: >-
+      Public reporting, broadcast summaries, and social media records confirm that Steve Baker repeatedly stated that cameras 602 and 940 verify the figure walking near Peace Circle between 20:03:32 and 20:04:02 down to the millisecond. Technical analysis confirms that while Baker made these statements, the cited numbers actually denote the file start times rather than the exact moments the subject appears on screen. The claim evaluates what Baker reported, which is an established matter of public record.
+  - claimId: PIPE-C033
+    verdict: weakly_supported
+    confidence: moderate
+    reasoning: >-
+      The misidentification defense posits that Cole was walking on the northwest side of Capitol Hill while the bombs were planted on the southeast side. This claim is undermined by the lack of objective forensic identification of the figure in the footage, the figure's temporal contradiction with the bomber's track, and the fact that Cole's phone engaged in cell sessions directly tracking the bomber and pointing away from Peace Circle. The strongest opposing consideration is that the figure's presence on the northwest side aligns with Cole's initial interview statements about walking alone near a protest.
+  - claimId: PIPE-C079
+    verdict: well_supported
+    confidence: high
+    reasoning: >-
+      Evaluation under study PIPE-S003 using pre-registered coding rules confirms that Cole's pre-admission statements fit the October footage no better than the sworn route of the bomber. Cole provided only generic descriptions of walking alone for an hour wishing he had headphones, and his specific details (his car, a restaurant, a Confederate flag) cannot be corroborated or refuted by either surveillance track. The strongest opposing consideration is that Cole's mention of a protest area led researchers to search and locate the northwest Capitol footage.
+  - claimId: PIPE-C027
+    verdict: established
+    confidence: high
+    reasoning: >-
+      The sworn complaint affidavit explicitly sets forth seven cellular data transactions between 7:39 and 8:24 p.m., matching each session to the bomber's location across five specific antenna sectors along the route. Spatial analysis validates that the bomber's sworn route falls within the nominal arcs of these sectors. The strongest opposing consideration is that cell sector coverage represents a broad wedge rather than a pinpoint coordinate, and the defense has moved to suppress this location data.
+  - claimId: PIPE-C101
+    verdict: established
+    confidence: high
+    reasoning: >-
+      Federal court docket records in United States v. Cole confirm that defense counsel filed a Notice of Filing Under Seal regarding their Motion to Suppress CSLI and Incorporated Memorandum of Law on December 4, 2026 (ECF No. 152). The filing is an undisputed procedural milestone on the public docket. The strongest opposing consideration is that the substantive legal and factual grounds of the motion remain sealed from public view.
+  - claimId: PIPE-C026
+    verdict: established
+    confidence: high
+    reasoning: >-
+      The government's formal detention proffer (ECF No. 17) explicitly alleges that an automated license plate reader captured Cole's 2017 Nissan Sentra taking the South Capitol Street exit from I-395 South at approximately 7:10 p.m. on January 5, 2021. Adversarial researchers and defense advocates publicly acknowledge and concede this LPR record in their own analyses. The strongest opposing consideration is that an LPR hit identifies a vehicle rather than the physical identity of the driver inside it.
+  - claimId: PIPE-C040
+    verdict: mixed
+    confidence: moderate
+    reasoning: >-
+      The public transcript demonstrates substantial interrogation contamination: before Cole confessed, agents explicitly supplied the target buildings, the operational hours, Folger Park, the shoe model, and eight bomb components. The government points to Cole naming Lilly Miller sulfur dust matching a 2018 purchase, but the public record does not show whether agents prompted the ingredient or whether it was found in the devices. The strongest opposing consideration is the government's proffer that Cole provided granular details regarding 60-minute timers, Google Maps reconnaissance, and carrying boxes.
+  - claimId: PIPE-C091
+    verdict: well_supported
+    confidence: moderate
+    reasoning: >-
+      In its opposition to the motion to suppress (ECF No. 130), the prosecution cites the interrogation transcript where Cole named Lilly Miller sulfur dust and pairs it with Capital One card records showing a purchase of that exact product on January 14, 2018. While the underlying financial records remain under protective order, this is an explicit, verifiable proffer in a signed federal pleading. The strongest opposing consideration is that garden sulfur is a standard consumer product and the transaction occurred three years prior to the incident.
+  - claimId: PIPE-C080
+    verdict: established
+    confidence: high
+    reasoning: >-
+      Review of the interview transcript (ECF No. 102-1) and both parties' pleadings confirms that before Cole admitted being the individual on video at transcript page 93, the agents repeatedly named the RNC, DNC, Folger Park, the 7:34–8:18 p.m. timeframe, showed him the Nike shoes, and itemized the bomb parts. While Cole had earlier described parking near a divided road by a park, he did not independently supply those specific investigative targets. The strongest opposing consideration is the government's argument that Cole's initial spatial description of the parking area was unprompted.
+  - claimId: PIPE-C082
+    verdict: well_supported
+    confidence: high
+    reasoning: >-
+      Cole's pre-admission description of parking where "a road splits in the middle and, like, two grassy areas on each side" was evaluated against U.S. Census Bureau TIGERweb data and District Department of Transportation street centerlines. Both official geographic datasets confirm that D Street SE divides into two distinct roadways enclosing Folger Park between 2nd and 3rd Streets SE. The strongest opposing consideration is that Cole's colloquial phrasing was generic and could theoretically describe other divided park boulevards in the region.
+  - claimId: PIPE-C039
+    verdict: established
+    confidence: high
+    reasoning: >-
+      The prosecution's detention memorandum (ECF No. 17) and suppression opposition (ECF No. 130) outline in detail Cole's post-waiver account of manufacturing the devices, transporting them in shoe boxes, setting 60-minute kitchen timers, and planting them at the DNC and RNC. The claim merely states what the prosecution's narrative contains, which is an established matter of public record. The strongest opposing consideration is the defense's position that this narrative was coerced and largely adopted from suggestions made by the interviewing agents.
+  - claimId: PIPE-C041
+    verdict: established
+    confidence: high
+    reasoning: >-
+      The interrogation transcript verifies that agents utilized classic Reid minimization techniques ("everyone makes mistakes," "one stupid night") and implied that confessing was the only way forward. Furthermore, the prosecution explicitly concedes in ECF No. 130 that agents told Cole that telling the truth might relieve his family of the burden of traveling to D.C. under subpoena the next day. The strongest opposing consideration is the government's legal argument that these tactics constituted permissible, voluntary persuasion rather than unlawful psychological coercion.
+  - claimId: PIPE-C095
+    verdict: established
+    confidence: high
+    reasoning: >-
+      The government's suppression brief (ECF No. 130) quotes Cole telling his parents during a recorded detention call on December 12, 2025, that "what I did four years ago, that was the dumbest thing I've ever done in my life." Independent reporting confirms this recorded audio was played in open court during the suppression hearing on December 8, 2026. The strongest opposing consideration is that Cole's phrasing echoed themes introduced by agents during the interrogation, and his parents immediately told him he did nothing, to which he agreed.
+  - claimId: PIPE-C102
+    verdict: established
+    confidence: high
+    reasoning: >-
+      Defense motion ECF No. 145 and government response ECF No. 156 confirm that Exhibit B (the interrogation video files) was publicly filed and is physically held by defense counsel. The government's brief formally requests that public access be restricted to in-person viewing in the courthouse media room rather than permitting file duplication or distribution. The strongest opposing consideration is the defense's argument that the exhibit is formally unsealed and subject to the standard common-law right of public inspection.
+  - claimId: PIPE-C020
+    verdict: established
+    confidence: high
+    reasoning: >-
+      The sworn complaint affidavit itemizes bank and credit card transactions showing Cole purchasing galvanized pipes, iron and galvanized end caps, 9-volt battery snap connectors, kitchen timers, 14-gauge wire, and steel wool during 2019 and 2020. The defense acknowledged in its detention opposition that the government's proffer establishes these consumer transactions. The strongest opposing consideration is the defense's argument that these transactions represent lawful, ubiquitous consumer purchases spanning two years rather than proof of a bomb-making plot.
+  - claimId: PIPE-C099
+    verdict: established
+    confidence: high
+    reasoning: >-
+      The joint status report of December 7, 2026 (ECF No. 157) shows that Cole's defense explicitly quoted House Subcommittee Chairman Barry Loudermilk stating at a January 14, 2026 hearing that FBI operational updates recorded two eyewitnesses describing the suspect as a White male. The government did not dispute the accuracy of the quotation in the joint filing. The strongest opposing consideration is that eyewitness descriptions of a masked, hooded suspect at night are notoriously unreliable and have limited probative value.
+  - claimId: PIPE-C036
+    verdict: established
+    confidence: high
+    reasoning: >-
+      Court records in Kerkhoff v. Blaze Media LLC and filings in United States v. Cole confirm that Blaze Media formally retracted its November 8, 2025 investigative article that had accused a former Capitol Police officer of planting the pipe bombs. The retraction is a verified public fact confirmed by independent news reports. The strongest opposing consideration is that Blaze Media has continued to vigorously defend against the resulting civil defamation lawsuit on procedural and legal grounds.
+  - claimId: PIPE-C085
+    verdict: contradicted
+    confidence: high
+    reasoning: >-
+      The November 2025 Blaze Media report claimed a proprietary, algorithm-driven software gait match yielding a 94% to 98% match from an unnamed analyst. In contrast, Steve Baker's October 2026 identification of the figure in CCTV as Cole rested upon visual recognition of clothing items (a cloth mask and jacket) by Cole's family, with gait mentioned only impressionistically to differentiate the subject from the bomber. The strongest opposing consideration is that both investigative efforts were spearheaded by Baker and relied on unvalidated visual interpretations of Capitol CCTV.
+  - claimId: PIPE-C052
+    verdict: weakly_supported
+    confidence: moderate
+    reasoning: >-
+      The theory that a law enforcement insider planted the devices originated with a news story that was subsequently retracted by its publisher, and it is unsupported by any physical, digital, or video evidence. Although the former officer showed "Deception Indicated" on an FBI polygraph, polygraphs are substantively inadmissible, and the FBI's inquiry verified alibi evidence placing her away from Capitol Hill. The strongest opposing consideration is the defense's ongoing pursuit of subpoenaed discovery revealing gaps in the FBI's inquiry, including uncollected cellular location data.
+  - claimId: PIPE-C086
+    verdict: established
+    confidence: high
+    reasoning: >-
+      Defense filings (ECF Nos. 88, 96, 104) and government briefs (ECF Nos. 99, 105) explicitly state that Cole's counsel are pursuing an alternative-perpetrator defense under Rule 17(c) naming the former Capitol Police officer. The district court's pretrial orders specifically established scheduling deadlines for motions concerning the admissibility of alternative-perpetrator evidence. The strongest opposing consideration is the government's position that this defense is completely baseless and lacks any direct nexus to the charged crimes.
+  - claimId: PIPE-C098
+    verdict: well_supported
+    confidence: moderate
+    reasoning: >-
+      In its motion to compel (ECF No. 128), the defense detailed specific omissions in the government's discovery regarding the former officer, noting the absence of cell-site location records, an Apple account warrant, home security video, and a forensic extraction of the device she carried in January 2021. The government's opposition (ECF No. 158) outlined other investigative steps taken but did not contradict the defense's specific list of omitted records. The strongest opposing consideration is that the government may have possessed operational reasons for not pursuing those specific investigative avenues.
+  - claimId: PIPE-C076
+    verdict: established
+    confidence: high
+    reasoning: >-
+      The Joint Status Report (ECF No. 100) and the court's subsequent order (ECF No. 137) verify that Cole's defense subpoenaed native video files and January 5, 2021 text communications from the third party's phone. These records establish that the government produced a 223-message PDF extraction report while refusing a complete native extraction as irrelevant. The strongest opposing consideration is the government's legal argument that the requested broader digital extraction is completely irrelevant and protected from discovery under applicable procedural rules.
+  - claimId: PIPE-C077
+    verdict: established
+    confidence: high
+    reasoning: >-
+      Technical review in study PIPE-S004 verified that the 63-minute video breakdown published by Steve Baker and Kyle Seraphin on October 18, 2026, contains video clips of a dark sedan captioned "3rd street SW at 8:03:35 to 8:03:49 p.m." and "C street at 8:04:19 p.m." The claim merely asserts that these clips are so captioned in Baker's breakdown, which is an established visual fact. The strongest opposing consideration is that the breakdown fails to provide the underlying camera identifiers, native provenance, or clock synchronization for these vehicle clips.

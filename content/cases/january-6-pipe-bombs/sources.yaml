@@ -715,3 +715,98 @@
   verificationNote: "Read in full from the RECAP archive on 2026-11-17 (2 pages). Whether the court granted it could not be read: the docket pages refuse the reading tool, and no order on it is in the archive."
   reliabilityNotes:
     - "A motion, not an order: the schedule it proposes holds only if the court adopts it."
+
+# ── 2026-12-12: the filings of November 24 to December 7, and the December 8 hearing ──
+# Read from the RECAP archive by probing its storage paths one number at a time
+# (Nos. 133–136, 138–140, 143, 146–149, 151, 153–155 and 160 return 404; the docket
+# pages still refuse the reading tool). Several name the former officer and her
+# partner; this site does not.
+
+- id: SRC-PIPE-ECF137-ORDER-RULE17-SUBPOENAS
+  title: "Order granting the defendant's renewed motion for early return of Rule 17(c) subpoenas (ECF No. 137, filed 11/24/26)"
+  organization: "U.S. District Court for the District of Columbia (Judge Amir H. Ali)"
+  year: "2026"
+  sourceType: report
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.288125/gov.uscourts.dcd.288125.137.0.pdf
+  verification: ai_verified
+  verificationNote: "Read in full from the RECAP archive on 2026-12-12 (3 pages). It does not name the person the subpoenas are directed to; the government's opposition of December 7 (ECF No. 158) does."
+  reliabilityNotes:
+    - "The court's own order: it authorizes the subpoenas without ruling on the government's objections to their scope."
+
+- id: SRC-PIPE-ECF145-DEFENSE-MOTION-PUBLIC-ACCESS-VIDEO
+  title: "Defendant Brian Cole, Jr.'s motion to affirm public access to publicly filed Exhibit B (ECF No. 145, filed 12/04/26)"
+  organization: "Counsel for Brian Cole, Jr. (Litson PLLC; Humanity Dignity and Rights LLC)"
+  year: "2026"
+  sourceType: report
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.288125/gov.uscourts.dcd.288125.145.0.pdf
+  verification: ai_verified
+  verificationNote: "Read in full from the RECAP archive on 2026-12-12 (7 pages). It sets out the government's position in the government's own words, at pp. 3–5."
+  reliabilityNotes:
+    - "The defense's motion; the government's position inside it is the government's own statement, conferred before filing."
+
+- id: SRC-PIPE-ECF156-GOVT-RESPONSE-PUBLIC-ACCESS-VIDEO
+  title: "Government's response to defendant's motion to affirm public access to Exhibit B (ECF No. 156, filed 12/07/26)"
+  organization: "U.S. Attorney's Office for the District of Columbia"
+  year: "2026"
+  sourceType: report
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.288125/gov.uscourts.dcd.288125.156.0.pdf
+  verification: ai_verified
+  verificationNote: "Read in full from the RECAP archive on 2026-12-12 (5 pages). No ruling on the motion was in the archive on 2026-12-12."
+  reliabilityNotes:
+    - "The government's argument for restricting distribution: its account of risk to the agents and to the jury pool is advocacy, and it cites online commentary, not a record of threats."
+
+- id: SRC-PIPE-ECF150-DEFENSE-SUPPRESSION-REPLY
+  title: "Defendant Brian Cole Jr.'s reply in support of his motion to suppress statements (ECF No. 150, filed 12/04/26)"
+  organization: "Counsel for Brian Cole, Jr. (Litson PLLC; Humanity Dignity and Rights LLC)"
+  year: "2026"
+  sourceType: report
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.288125/gov.uscourts.dcd.288125.150.0.pdf
+  verification: ai_verified
+  verificationNote: "Read in full from the RECAP archive on 2026-12-12 (28 pages). It quotes the interview transcript (ECF No. 102-1) by page and line, and the report of the government's neuropsychologist; its exhibits H, I, J and Q (subpoena papers, FBI interview reports and a transport record) are filed under seal. It names private members of Cole's family; this site does not."
+  reliabilityNotes:
+    - "The defense's argument for suppression: its quotations of the transcript can be checked against the public transcript; its account of sealed exhibits cannot."
+
+- id: SRC-PIPE-ECF152-NOTICE-SEALED-CSLI-MOTION
+  title: "Notice of filing under seal of defendant's motion to suppress CSLI, incorporated memorandum of law, and exhibits (ECF No. 152, filed 12/04/26)"
+  organization: "Counsel for Brian Cole, Jr. (Litson PLLC; Humanity Dignity and Rights LLC)"
+  year: "2026"
+  sourceType: report
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.288125/gov.uscourts.dcd.288125.152.0.pdf
+  verification: ai_verified
+  verificationNote: "Read in full from the RECAP archive on 2026-12-12 (3 pages). The motion itself is sealed; its grounds are not public."
+  reliabilityNotes:
+    - "A notice of filing: it shows that the motion was filed and why it is sealed, nothing of its argument."
+
+- id: SRC-PIPE-ECF157-JOINT-STATUS-REPORT
+  title: "Joint status report (ECF No. 157, filed 12/07/26)"
+  organization: "Counsel for Brian Cole, Jr. and the U.S. Attorney's Office for the District of Columbia"
+  year: "2026"
+  sourceType: report
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.288125/gov.uscourts.dcd.288125.157.0.pdf
+  verification: ai_verified
+  verificationNote: "Read in full from the RECAP archive on 2026-12-12 (9 pages). It names the former officer, and describes a memorandum about her that it says her own civil complaint reports; this site does not name her and leaves that account out."
+  reliabilityNotes:
+    - "Each side's position in its own words, under its own heading. The defense quotes a congressional hearing statement this site has not read at its source."
+
+- id: SRC-PIPE-ECF158-GOVT-OPPOSITION-COMPEL-PHONE-IMAGE
+  title: "Government's opposition to defendant's motion to compel production of third party's cellphone image (ECF No. 158, filed 12/07/26)"
+  organization: "U.S. Attorney's Office for the District of Columbia"
+  year: "2026"
+  sourceType: report
+  url: https://storage.courtlistener.com/recap/gov.uscourts.dcd.288125/gov.uscourts.dcd.288125.158.0.pdf
+  verification: ai_verified
+  verificationNote: "Read in full from the RECAP archive on 2026-12-12 (20 pages). It names the former officer and her partner throughout and describes her private circumstances; this site does not name either and publishes only what bears on what the FBI's inquiry collected."
+  reliabilityNotes:
+    - "The government's description of its own inquiry and of records it gave the defense under a protective order; the records are not public."
+
+- id: SRC-PIPE-FOX-SUPPRESSION-HEARING
+  title: "DC pipe bomb suspect fights to toss confession as prosecutors play FBI interview"
+  authors: ["Michael Sinkewicz", "Jake Gibson"]
+  organization: "Fox News"
+  year: "2026"
+  sourceType: webpage
+  url: "https://www.foxnews.com/us/dc-pipe-bomb-suspect-fights-toss-confession-prosecutors-play-fbi-interview"
+  verification: ai_verified
+  verificationNote: "Published December 9, 2026; read on 2026-12-12. Reports the suppression hearing of Tuesday, December 8. The only first-hand report of the hearing found; other pages found carry its text."
+  reliabilityNotes:
+    - "A reporter's account of what was played and said in open court, not a transcript; the hearing transcript is not yet public."
