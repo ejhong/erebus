@@ -2019,7 +2019,7 @@
   title: "Defense status report: 12.1 terabytes of digital forensic data received in March 2026, still requiring forensic processing before review"
   claimIds: [KRK-C019]
   sourceId: SRC-KSL-BINDOVER-2026
-  direction: undermines
+  direction: supports
   strength: weak
   sourceStatement: >-
     KSL quotes the defense's post-preliminary-hearing status report:
@@ -2064,11 +2064,11 @@
     preparation periods, pretrial deadlines, anticipated trial length, and
     number of alternate jurors."
   editorInference: >-
-    As of the edition's date no trial date has been set. The trial is
-    where the withheld packages this case tracks — the autopsy record, the
-    fragment inventory, the original media — would be expected to be
-    tested in public, so their release is not imminent on the court's
-    calendar. Procedural status last checked 2026-10-20.
+    As of the edition's date no trial date has been set. Nothing in this
+    record says when, or whether, the non-public materials this case
+    tracks — the autopsy record, the fragment inventory, the original
+    media — will be disclosed or tested in public. Procedural status as
+    of 2026-10-20; the trial date set on November 9 is KRK-E076.
   exactLocator: "KSL.com, October 5, 2026, paragraphs describing the scheduling order"
   limitations:
     - "Reporting of an order not itself read; the October 23 hearing had not taken place when this record was written."
@@ -2124,7 +2124,7 @@
   title: "The scheduling memoranda: the state proposes January 31, 2028; the defense says evidence is still being processed and it will subpoena university records"
   claimIds: [KRK-C019]
   sourceId: SRC-KSL-TRIAL-MEMOS-2026
-  direction: undermines
+  direction: supports
   strength: weak
   sourceStatement: >-
     KSL quotes the state's memorandum: "The state therefore proposes that
@@ -2229,3 +2229,38 @@
     extractedBy: "claude-opus-5-5 (operator, session 2026-11-10-session-site-153450)"
     runId: "2026-11-10-session-site-153450"
     date: "2026-11-10"
+
+# ── the university's own cleanup record (session 2026-12-15-session-site-033441) ──
+
+- id: KRK-E077
+  title: "The university's emergency payment form: a cleanup order placed with a vendor on September 11, 2025, 'Clean up for shooting incident'"
+  claimIds: [KRK-C013]
+  sourceId: SRC-UVU-GRAMA-PAYMENT-2025
+  direction: supports
+  strength: weak
+  sourceStatement: >-
+    The form states: "University procurement policies and procedures were
+    not followed when placing the procurement described below because it
+    was an extreme emergency." Its fields read: "Date the order was
+    9/11/2025"; "Invoice Date* 9/19/2025"; "Invoice Amount* 6,090.52";
+    "Product Description Clean up for shooting incident."
+  editorInference: >-
+    The university's own record puts a cleanup order with an outside
+    vendor on the day after the killing, placed as an emergency outside
+    the usual purchasing rules. Until now this case knew the order only
+    through a secondary write-up of the records. It dates the start of
+    the work on the site; it does not show excavation or paving, which
+    this case still knows from that write-up's reading of the
+    university's internal messages (KRK-E033). Nor does it say who
+    authorized the work, or when the investigators released the scene.
+  exactLocator: "UVU 25-326:0022, p. 1 (Order Information fields)"
+  limitations:
+    - "A cleanup order is not paving: the form does not describe the work beyond its one-line description."
+    - "The vendor's name and invoice number are redacted; the attachments the form calls for (invoice, proof of services) are not on the page."
+    - "Read from the text layer of a scanned page, not checked against the page image."
+  reviewState: ai_extracted
+  origin:
+    ref: "operator session: primary record behind the paving chronology (KRK-C013)"
+    extractedBy: "claude-opus-5-5 (operator, session 2026-12-15-session-site-033441)"
+    runId: "2026-12-15-session-site-033441"
+    date: "2026-12-15"

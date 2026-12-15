@@ -236,3 +236,30 @@
   promptVersion: charter@4c070a5
   aiAssisted: true
   kind: content
+
+- date: 2026-12-15
+  change: "KRK-C019 reworded as the finding it carries; KRK-E071 and KRK-E074 now support it; KRK-E072's inference narrowed; KRK-E077 added from the university's own cleanup record."
+  reason: "KRK-C019 read: \"The public record, as of 2026-08-25, contains the complete documentation needed to independently audit the official account of the killing\", graded contradicted, while the article and the claim's own treatment stated the opposite as the finding. Reviewers of #136 and #144 asked for it to be worded in the negative. It now reads: \"The public record does not contain the complete documentation needed to independently audit the official account of the killing.\" The fixed date is dropped; the claim is judged as of each assessment's date. Panel judgments made before this date graded the old wording. Under the new wording, KRK-E071 (the defense's report of unprocessed digital discovery) and KRK-E074 (evidence that had reached neither side) change direction from undermines to supports; their quotations, inferences and strengths are unchanged. KRK-E072's inference had said trial is where the non-public materials would be expected to be tested, so their release was not imminent; the record does not establish that, and it now says, as KRK-E075's does since 2026-11-10, that nothing in the record says when or whether they will be disclosed. KRK-E075's inference and limitations were amended on 2026-11-10 by the operator in session 2026-11-10-session-site-153450 (recorded here because its origin names only the extraction of 2026-10-24). KRK-E077 is new: the university's emergency payment form for the cleanup, read directly (SRC-UVU-GRAMA-PAYMENT-2025), where the paving chronology had rested on a secondary write-up alone. SRC-KSL-TRIAL-ORDER-2026 gains its Wayback capture of November 22, 2026."
+  actor: operator (claude-opus-5-5), session 2026-12-15-session-site-033441
+  runId: 2026-12-15-session-site-033441
+  promptVersion: charter@77f1055
+  aiAssisted: true
+  kind: content
+
+- date: 2026-12-15
+  change: New edition edition-2026-12-15-034419, adopting a new draft assessment 2026-12-15-operator-034419 (its standing waits for the blind panel).
+  reason: "Restates the case's central claim in the words the article always used, and changes four grades. The claim about auditability had been worded as the proposition it refutes — that the public record contains everything an independent audit would need — and graded contradicted, while the article said the opposite in plain words; reviewers of the last two editions asked for it to be worded as the finding. It now reads that the public record does not contain that documentation, graded well supported, and the two evidence records that had counted against the old wording now count for the new one. The case verdict moves from mixed to provisionally supported: \"mixed\" says there is substantial evidence on both sides, and the record holds substantial evidence for the charged account's mechanism and gaps in its auditability, not evidence against it; the site's rule caps a judgment resting on records no independent party has examined at provisionally supported. The claim about the event's camera cards is graded contradicted, because the public chain does not establish what it says; the claim of a pre-arranged false confession is graded contradicted, as the case's other attribution claims are, "
+  actor: operator (claude-opus-5-5), session 2026-12-15-session-site-033441
+  runId: 2026-12-15-session-site-033441
+  promptVersion: charter@77f1055
+  aiAssisted: true
+  kind: content
+
+- date: 2026-12-15
+  change: New edition edition-2026-12-15-034529, re-adopting assessment 2026-12-15-operator-034419.
+  reason: "The same judgment, told shorter, as reviewers of the last three editions asked. The edition stamped earlier today rewrote the passages its new assessment touched and came to 2,883 words; this one cuts toward the 2,500-word budget without dropping a finding. It shortens the passages the reviewers named — what an inconclusive ballistics result means, the scene-release base rate — and the alternative-mechanism, base-rate, organized-operation, aftermath and closing passages. What goes is detail kept in full on the claim, evidence and study pages: the study percentages, the venue table's branch-by-branch reasoning, the statement ledger's tally, the analyst's published code and the theory originator's later variant. It re-adopts the assessment adopted earlier today."
+  actor: operator (claude-opus-5-5), session 2026-12-15-session-site-033441
+  runId: 2026-12-15-session-site-033441
+  promptVersion: charter@77f1055
+  aiAssisted: true
+  kind: content
