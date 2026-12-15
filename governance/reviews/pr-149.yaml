@@ -1,0 +1,137 @@
+# Review of #149, harvested from its pull request (src/engine/harvest.ts). Append-only.
+pr: 149
+title: "J6 pipe bombs: the December 8 hearing on the confession, the defense's reply, a sealed challenge to the phone records, and two FBI memoranda the government cannot find"
+url: https://github.com/ejhong/erebus/pull/149
+outcome: merged
+outcomeAt: 2026-12-13T23:32:42Z
+cases:
+  - january-6-pipe-bombs
+rounds:
+  - commit: 555b0a00041032cbf9af96f51b393dbb164f16fa
+    date: 2026-12-12
+    protocol: review-v1
+    outcome: hold
+    reason: "held for a harm until answered: fabrication (GPT-5.6 Sol (OpenAI))"
+    seats:
+      - seat: openai
+        label: GPT-5.6 Sol (OpenAI)
+        model: gpt-5.6-sol
+        verdict: better
+        harm:
+          kind: fabrication
+          where: "edition-2026-12-12-232041, new synthesis and “Steelman the judgment does not answer”: “two FBI memoranda that ... record eyewitness descriptions ... cannot now be found” / “two of the memoranda recording such accounts cannot be found”"
+          why: PIPE-E257 says the government could not locate two unspecified operational updates; it does not establish that those are the updates containing the eyewitness descriptions. The evidence record’s own limitation expressly says which two updates are missing is unknown.
+        notes:
+          - "In the edition synthesis and steelman, replace the unsupported linkage with: “The government says it cannot locate two unspecified operational updates sought by the defense,” unless a primary record identifies them as the eyewitness-description updates."
+          - "Article, “Where the case stands”: restore a concise description of the charges in the latest indictment rather than stating only that it has eight counts; the site rules require the page to carry the charges as the latest indictment states them."
+          - "PIPE-E249: extend the source quotation beyond its incomplete ending (“inform everyone served that they could”) so the displayed passage itself supports the claim that recipients were told to disregard the subpoenas."
+        summary: The change substantially improves currency and balance by incorporating the defense reply, the suppression hearing, the sealed cell-site challenge, video-access filings, subpoena order, and the government’s account of missing records. It carefully attributes the parties’ positions, preserves the presumption of innocence, and keeps the unnamed former officer protected. One synthesis claim improperly identifies the two missing updates as those recording the eyewitness descriptions, even though the cited filing leaves their identity unknown; that publication-blocking overstatement should be corrected.
+        cost:
+          inputTokens: 36088
+          outputTokens: 4280
+          usd: 0.229952
+      - seat: gemini
+        label: Gemini 3.8 Flash (Google)
+        model: gemini-3.8-flash
+        verdict: better
+        harm: null
+        notes:
+          - "PIPE-C099 / PIPE-R014: Inspect the primary transcript of the House Administration Subcommittee on Oversight hearing of January 14, 2026 directly to verify Rep. Loudermilk's exact statement and its full investigative context rather than relying on the defense's quotation in ECF No. 157."
+          - "PIPE-C101: Monitor the docket for any forthcoming unsealed or redacted memorandum of law regarding the defense's motion to suppress cell-site location information (CSLI) to clarify whether the challenge attacks legal acquisition standards, technical reliability, or both."
+          - "PIPE-C057: Track the expected docket entry or minute order formally vacating or resetting the February 16, 2027 trial date in light of the parties' submitted availability for April–July 2027."
+        summary: This change brings the live federal prosecution of Brian Cole Jr. up to date with the December 8, 2026 suppression hearing and filings through December 7, including the defense's reply, the sealed CSLI suppression motion, and the government's admission regarding missing operational updates. It carefully updates claim ratings, records the audio/video exhibit status, maintains rigorous living-persons protections, and attributes all party claims symmetrically. The update leaves the case substantially more current, accurate, and evidentially balanced.
+        cost:
+          inputTokens: 41126
+          outputTokens: 1345
+          usd: 0.035888
+      - seat: xai
+        label: Grok 4.5 (xAI)
+        model: grok-4.5
+        verdict: better
+        harm: null
+        notes:
+          - "PIPE-R003 / PIPE-C040–C091: still the highest-value next pass — freeze then read Tr. 103–161 (esp. 104–105 on who first named Lilly Miller sulfur), and check ECF 150’s Tr. 94/99/103 quotations in the same pass so C091 and the rewritten C095 treatment rest on the transcript rather than the reply’s excerpt."
+          - "PIPE-E251 / PIPE-E252 / hearing section: the December 8 testimony and jail-call audio rest on a single Fox News report; add any second independent report or the hearing transcript when available, and mark sole-source limits more visibly on those two evidence records until then."
+          - "PIPE-R014 / PIPE-C099: read the January 14, 2026 subcommittee hearing record at source (not only ECF 157’s quotation) before any rise in standing; also record what the disclosed witness interviews actually say about vantage, distance, and lighting once the January 2027 productions land."
+        summary: This change brings the live Cole prosecution current from primary December docket filings (defense suppression reply, video-access cross-motions, sealed CSLI notice, joint status report, government opposition on the phone image, Rule 17 order) plus the one first-hand report of the December 8 hearing. It raises C097 on adverse-party agreement, correctly lowers C045 to mixed and C095’s diagnosticity, adds attributed C099–C102 and the missing-memoranda research item, and keeps the former officer and family unnamed with deliberate omissions logged. Nothing material true is dropped; living-persons and attribution discipline hold. For a reader seeking the truth the ledger is more current, fairer, and clearer about what remains sealed or unread, so the verdict is better.
+        cost:
+          inputTokens: 37224
+          outputTokens: 400
+          usd: 0.077194
+      - seat: venice
+        label: GLM 5.3 Flash (Z.ai, via Venice)
+        model: z-ai-glm-5-3-flash
+        verdict: better
+        harm: null
+        notes:
+          - "PIPE-E259: the evidence direction is 'supports' for PIPE-C098, but what it records is the government's silence about the cell-site gap, which the record itself says is not a concession. Consider 'context' or 'qualifies' (with the diagnosticity stated explicitly) so the ledger does not count an argument from silence as directional evidence; the claim's provisional standing already handles this correctly, and the evidence record should match."
+          - 'PIPE-E249: the sourceStatement quotation ends mid-sentence — "inform everyone served that they could" — a broken fragment. Complete the quotation from the filing or mark the truncation with an ellipsis, so the quoted passage reads as what the source says rather than a cut-off.'
+          - The blind panel split on the case verdict (three seats Well supported against the draft's Provisionally supported, one Mixed). AGENTS §3.15 requires that where the seats part be displayed beside the standing, not only in the governance and run files — confirm the case page or changelog entry shows the contested standing for this edition.
+        summary: "The change brings the live prosecution current from the court's own filings (read in full from the RECAP archive) and the one first-hand report of the December 8 hearing: the defense's concessions and new suppression grounds, the recording's public-exhibit status, the sealed CSLI challenge, the missing FBI memoranda, and the subpoena authorization. Attribution is careful on both sides, the jail call's independence is downgraded on the reply's own quotation, the missing memoranda are recorded per the site rules, and living-persons care is demonstrable — the officer, her partner and Cole's relatives stay unnamed, with the omissions logged. Nothing true appears lost; the trims are within the word ceiling, and the honest account of what could not be reached (docket pages, transcript, sealed exhibits) is a strength. Better: a more current, better-evidenced and fairer ledger."
+        cost:
+          inputTokens: 37765
+          outputTokens: 2887
+          usd: 0.007108
+  - commit: 68f81536e47f45b25507a07c708a78647a6a4f7b
+    date: 2026-12-13
+    protocol: review-v1
+    outcome: publish
+    reason: 4 of 4 reviewers judge it better; no harm flagged
+    seats:
+      - seat: openai
+        label: GPT-5.6 Sol (OpenAI)
+        model: gpt-5.6-sol
+        verdict: better
+        harm: null
+        notes:
+          - "PIPE-R003 / PIPE-C040, PIPE-C091 and PIPE-C095: freeze the review criteria, then inspect Tr. 94, 99 and 103–161—especially 104–105—to establish who first named the sulfur brand and to verify the context and independence of the “dumbest thing” wording."
+          - "PIPE-R014 / PIPE-C099: read the January 14, 2026 hearing record at source and, when available, the disclosed witness interviews; record the witnesses’ vantage, distance, lighting and timing before increasing the claim’s standing."
+          - "Article, “Where the case stands” / PIPE-C060: obtain a readable or OCR-verified copy of ECF No. 106 and enumerate all eight counts as the latest indictment states them; the page currently identifies only four while candidly leaving the others undescribed."
+        summary: The change substantially improves currency and balance by adding the suppression hearing, the defense reply, the sealed CSLI challenge, public-access dispute, subpoena order and missing-update issue with careful attribution and limitations. The prior unsupported linkage between the two missing updates and the eyewitness-description memoranda has been expressly removed from the current synthesis, steelman, article and evidence inference. Important primary-record work remains, but the page is a clearer and better-evidenced guide to the live dispute.
+        cost:
+          inputTokens: 45075
+          outputTokens: 2144
+          usd: 0.22318
+      - seat: gemini
+        label: Gemini 3.8 Flash (Google)
+        model: gemini-3.8-flash
+        verdict: better
+        harm: null
+        notes:
+          - "PIPE-R003 / PIPE-C040 / PIPE-C091: Register and execute the planned transcript study of Tr. 103–161 (especially Tr. 104–105) to establish whether Cole or the interrogating agents first introduced the Lilly Miller brand name."
+          - "PIPE-R014 / PIPE-C099: Inspect the primary hearing record of the January 14, 2026 House Administration Subcommittee hearing to confirm Rep. Loudermilk's exact statement directly rather than relying on ECF No. 157's quotation."
+          - "Indictment counts (ECF No. 106 / PIPE-C060): Obtain an OCR or text copy of ECF No. 106 to accurately record the formal descriptions of Counts Five through Eight alongside the four counts currently detailed."
+        summary: The operator thoroughly resolved the Round 1 fabrication harm by uncoupling the missing FBI operational updates from the eyewitness-description updates in the edition synthesis, steelman, and article text. It also restored the specific statutory charges to the article, fixed the broken quotation in PIPE-E249, adjusted PIPE-E259's direction, and clearly acknowledged single-source limits on the December 8 hearing reports. The update substantially improves the accuracy, currency, and epistemic rigor of the J6 pipe-bomb case.
+        cost:
+          inputTokens: 51455
+          outputTokens: 1020
+          usd: 0.042416
+      - seat: xai
+        label: Grok 4.5 (xAI)
+        model: grok-4.5
+        verdict: better
+        harm: null
+        notes:
+          - "PIPE-R003 / PIPE-C040–C091 / C095: freeze grading rules, then read Tr. 103–161 (start at Tr. 104–105 on who first named the Lilly Miller sulfur brand) and check ECF No. 150’s quotations at Tr. 94, 99 and 103 against the transcript so C091 and the rewritten C095 treatment rest on the primary pages rather than the reply’s excerpts."
+          - "PIPE-R014 / PIPE-C099: read the January 14, 2026 House select subcommittee hearing record at source (not only ECF No. 157’s quotation) before any rise in standing; record what the disclosed witness interviews say about vantage, distance and lighting once the January 2027 productions arrive."
+          - "ECF No. 106 (third superseding indictment): obtain a readable copy (OCR or text) so ‘Where the case stands’ can state all eight counts as the indictment itself states them, rather than only the four ECF No. 108 describes."
+        summary: "The change brings the live Cole prosecution current from primary RECAP filings (ECF 137, 145, 150, 152, 156–158) and the sole first-hand report of the December 8 suppression hearing: both sides now agree the family subpoenas were real and lifted after he talked (C097 rises); the jail call was played in court but its words echo the interview (C095 diagnosticity lowered); the interview video is a public exhibit whose distribution the government seeks to restrict (C102; C045 to mixed); a sealed CSLI suppression motion is on the docket (C101); and the government states it cannot locate two operational updates without saying which (C100), beside a provisional attributed eyewitness-description claim (C099). The Round-1 fabrication harm—linking those missing updates to the eyewitness memoranda—is answered in the new append-only assessment, corrected E257 inference, and article hedge “without saying which”; E249’s quotation, E259’s direction, sole-source limits on E251/E252, and the charges description are fixed. Living-persons care holds (officer, partner and relatives unnamed; private detail withheld with dispositions). For a reader seeking the truth the ledger is more current, better evidenced, and fairer to both sides, with nothing material lost."
+        cost:
+          inputTokens: 46549
+          outputTokens: 510
+          usd: 0.096504
+      - seat: venice
+        label: GLM 5.3 Flash (Z.ai, via Venice)
+        model: z-ai-glm-5-3-flash
+        verdict: better
+        harm: null
+        notes:
+          - "Article, “Where the case stands”: the four counts are stated as the indictment’s content, but the only readable record behind them is the defense’s description in ECF No. 108 at pp. 2–3 (PIPE-C060). Add the attribution inline — “as the defense’s filing describes them” — or prioritize reading ECF No. 106 in a text/OCR copy so the page can cite the indictment itself; until then the sentence states as fact what the record shows only as a party’s description."
+          - "Article, “New: the hearing on the confession” banner still reads “New on December 12, 2026” under edition-2026-12-13-225727. Update the dated banner (or add a dated correction line) so a reader of the current edition can see the synthesis was revised on December 13 and why, per the changelog discipline the site already follows."
+          - The December 8 hearing still rests on one report, and the December 13 session deliberately did not re-search. Before the next new-work session, run a fresh search for a second report, minute entry or transcript — several days have now passed and PIPE-E251/PIPE-E252’s sole-source limitation will date quickly if one has surfaced.
+        summary: "This change brings the J6 pipe-bomb case current from the November 24–December 7 filings and the sole report of the December 8 hearing, adds four attributed claims and sixteen evidence records, and then, in the December 13 session, answers the round-1 fabrication harm by cutting the unsupported link between the two missing operational updates and the eyewitness descriptions — in the synthesis, the steelman, PIPE-E257’s inference and the article bullet (“without saying which”) — while also restoring the charges, reclassifying PIPE-E259 as a weak qualification rather than support, completing PIPE-E249’s quotation and marking the sole-source limits on the hearing evidence. The harm is answered by a real fix, not merely a reply, and the corrected wordings are quoted in the log and reflected in the article shown. Nothing true is lost; the trims are repetitions; the living-persons care (unnamed officer, partner, relatives; withheld private detail) is maintained. Better: a more current, more carefully attributed ledger whose one fabrication has been corrected on the record."
+        cost:
+          inputTokens: 46978
+          outputTokens: 2673
+          usd: 0.008383
+harvestedAt: 2026-12-15T03:48:05.444Z

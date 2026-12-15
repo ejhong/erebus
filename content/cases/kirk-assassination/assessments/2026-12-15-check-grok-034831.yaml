@@ -1,0 +1,305 @@
+# Cross-model check run — an independent judge (Grok 4.5 (xAI)), blind to all
+# prior assessments and to the editions (erebus check, check-v2; run 2026-12-15-check-kirk-assassination-034831).
+# role: check — never displayed as the case narrative; feeds the concurrence panel.
+# basis.ledgerHash is the ledger it judged. Append-only; NOT human reviewed.
+runId: 2026-12-15-check-grok-034831
+producedBy: 2026-12-15-check-kirk-assassination-034831
+model: Grok 4.5 (xAI) — independent check run via grok-4.5
+date: 2026-12-15
+promptVersion: check-v2
+humanReviewed: false
+role: check
+basis:
+  ledgerHash: c07d287ee440e7222149ab3ce7fca1368271bdcbbe58202a8b42311ab7e556c9
+caseAssessment:
+  verdict: provisionally_supported
+  components: []
+  loadBearing:
+    - KRK-C001
+    - KRK-C002
+    - KRK-C004
+    - KRK-C006
+    - KRK-C008
+    - KRK-C019
+  weakestLinks:
+    - KRK-C003
+    - KRK-C007
+    - KRK-C012
+    - KRK-C015
+    - KRK-C017
+    - KRK-C018
+    - KRK-C025
+  synthesis: "The public evidentiary record supplies convergent, multi-source
+    observations that a person was on the Losee Center roof and fled seconds
+    after the shot (video, FBI release, officer testimony), that a towel-wrapped
+    .30-06 bolt-action rifle was recovered along the apparent escape path, that
+    the medical examiner classified the death as homicide by gunshot wound to
+    the neck with recovered projectile fragments, and that DNA associations with
+    high reported statistical weight link Robinson to the rifle and related
+    items as presented at the preliminary hearing, together with attributed
+    statements and digital exhibits. These elements jointly render the official
+    single-shooter account provisionally supported on the core physical and
+    chronological outline at the observation and measurement rungs. At the same
+    time the record stops being independently auditable at several concrete
+    points: the ATF toolmark examination of the fragments was publicly
+    inconclusive (neither identification nor exclusion), seven photographed
+    fragments versus four (or five) examined remain unreconciled in any public
+    inventory, the complete autopsy package (scaled photographs, wound track,
+    fragment map, radiology) is not public and entered only through investigator
+    relay over defense objection, original event-camera storage cards are not
+    shown to have reached investigators (only copies and a delayed statement),
+    the courtyard was cleaned and paved within days under an authorization
+    vacuum the lead agent did not fill, and surrender-area video auto-deleted
+    unpreserved. Alternative mechanism and attribution claims (device at the
+    microphone, operational donor or foreign involvement, pre-arranged false
+    confession, abandoned screwdriver DNA, procurement-explosion nexus) are
+    contradicted or left without connective evidence once the ledger is weighed;
+    institutional-conduct claims of deliberate concealment are not established
+    by the documented irregularities once base-rate comparisons and the contempt
+    ruling’s limited scope are included. The bindover at probable-cause
+    standard, with evidence viewed favorably to the state, and the later trial
+    scheduling do not close the public gaps. Overall the official account is the
+    best-supported reading of what is public, yet remains only provisionally so
+    because the missing primary documentation (autopsy package, fragment chain,
+    original media ledger, scene-release forms) prevents full independent
+    reconstruction and leaves residual uncertainty that no amount of secondary
+    reporting can resolve. Sensitivity analysis shows the verdict would soften
+    toward mixed if the multi-source rooftop and rifle-recovery cluster were
+    removed, but would survive on the remaining medical, DNA, and statement
+    evidence; it hangs less on any single thread than on the cumulative absence
+    of the audit package itself."
+  steelman: The unreconciled seven-versus-four fragment discrepancy plus the
+    still-unreleased complete autopsy package (wound track, radiology, fragment
+    map) leave open the possibility that the fatal projectile family or
+    mechanism differs from the recovered rifle in ways the public ATF
+    inconclusive result and investigator-relayed gunshot classification cannot
+    rule out, an observation no current public record answers.
+claimAssessments:
+  - claimId: KRK-C001
+    verdict: established
+    reasoning: Independent visual-forensics video, FBI-released escape footage, and
+      sworn officer testimony on line-of-sight, prone gravel disturbance, and
+      rooftop flight converge on a person present and fleeing within seconds of
+      the shot. The strongest opposing consideration is that identity and what
+      was held remain unestablished from the footage alone, yet the claim as
+      stated requires only presence and flight.
+    confidence: high
+  - claimId: KRK-C002
+    verdict: well_supported
+    reasoning: FBI updates and hearing coverage place a towel-wrapped rifle and
+      ammunition in the wooded area along the escape route; caliber consistency
+      with the spent casing further ties the recovery. The strongest opposing
+      consideration is the additional scene items (empty holster, unfired .223)
+      that remain unconnected, but they do not negate the rifle recovery itself.
+    confidence: high
+  - claimId: KRK-C003
+    verdict: contradicted
+    reasoning: The public ATF examination explicitly could neither identify nor
+      exclude the recovered rifle as the source of the examined fragments; no
+      other public conclusive identification exists. The strongest opposing
+      consideration is class-level caliber consistency and cartridge-case
+      identification to the rifle, which fall short of the claim’s “conclusively
+      identified” standard for the fragments.
+    confidence: high
+  - claimId: KRK-C004
+    verdict: established
+    reasoning: Sworn examiner testimony and the filed report description state the
+      toolmark result was inconclusive on the fragments (neither identification
+      nor exclusion), with the cartridge case separately identified. Base-rate
+      studies confirm inconclusive is a standard non-error outcome, especially
+      on damaged specimens. The strongest opposing consideration is that the
+      full written laboratory report remains non-public, yet the sworn public
+      outcome is unambiguous.
+    confidence: high
+  - claimId: KRK-C005
+    verdict: well_supported
+    reasoning: Examiner testimony records seven fragments in a photograph versus
+      four received for examination, with no public reconciliation supplied as
+      of the claim’s date or in later itemizations. The strongest opposing
+      consideration is that routine explanations (ME retention, separate
+      packaging, consumption) have not been ruled out, only unpublished.
+    confidence: high
+  - claimId: KRK-C006
+    verdict: well_supported
+    reasoning: Lead-investigator testimony at the preliminary hearing relays the
+      medical examiner’s report classifying the death as homicide by gunshot
+      wound to the neck with projectile fragments recovered. The strongest
+      opposing consideration is that the report entered over a
+      hearsay/expert-without-expert objection and its author did not testify,
+      limiting independent weight.
+    confidence: high
+  - claimId: KRK-C007
+    verdict: contradicted
+    reasoning: The complete package of scaled wound photographs, wound track,
+      fragment map and radiology is repeatedly described as non-public; only
+      summarized findings entered through an investigator. The strongest
+      opposing consideration is that preliminary-hearing rules permit reliable
+      hearsay, yet the claim asks for public availability of the documentation
+      needed for independent reconstruction, which is absent.
+    confidence: high
+  - claimId: KRK-C008
+    verdict: well_supported
+    reasoning: Hearing testimony reports DNA on the rifle, Dremel, cartridges and
+      related items as extremely or highly likely Robinson’s, with statistical
+      support presented. The strongest opposing consideration is the state’s own
+      expert acknowledgment that transfer is possible and that activity-level
+      questions (when/how deposited) remain unresolved; laboratory data are not
+      independently reviewed.
+    confidence: moderate
+  - claimId: KRK-C009
+    verdict: well_supported
+    reasoning: Roommate interview video, extracted texts, Discord message and
+      engraved-ammunition exhibits were presented at the hearing and cited in
+      filings as attributing incriminating statements. The strongest opposing
+      consideration is that presentation is not full authentication; native
+      extractions and provider records have not been publicly examined, and the
+      defense disputes motive inferences.
+    confidence: moderate
+  - claimId: KRK-C010
+    verdict: contradicted
+    reasoning: The reviewed official record asserts no post-shot rooftop
+      disassembly, and an off-campus 8:07 sighting is not logically incompatible
+      with an 8:29 campus arrival; the publicized anomalies therefore do not
+      demonstrate inconsistency on current evidence. The strongest opposing
+      consideration is that the 8:07 video’s timestamp, location and subject
+      remain unauthenticated, leaving a residual feasibility question for route
+      reconstruction.
+    confidence: moderate
+  - claimId: KRK-C011
+    verdict: well_supported
+    reasoning: Footage presented in commentary shows the contractor removing and
+      pocketing the rear camera’s SD card within roughly four minutes of the
+      shot; sworn testimony confirms same-day provision of copies but is silent
+      on original-card timing. The strongest opposing consideration is that
+      purpose is invisible in the footage and the public artifact is a secondary
+      copy whose native metadata are unexamined.
+    confidence: moderate
+  - claimId: KRK-C012
+    verdict: contradicted
+    reasoning: The publicly documented chain establishes receipt of a flash drive
+      and downloadable copies the same day, plus a contractor statement months
+      later; it does not establish that every original storage card reached
+      investigators. The strongest opposing consideration is a secondary
+      assertion that the cards are in FBI possession, which remains unverified
+      by any public inventory.
+    confidence: moderate
+  - claimId: KRK-C013
+    verdict: well_supported
+    reasoning: GRAMA-derived records and the university’s own emergency-payment form
+      document cleanup ordered 11 September and pavers by 14 September; the lead
+      agent testified he did not authorize the alteration and learned of it
+      through news. The strongest opposing consideration is that another
+      official may have authorized release, and the secondary synthesis of the
+      full message chain has not been replaced by primary documents in every
+      detail.
+    confidence: high
+  - claimId: KRK-C014
+    verdict: established
+    reasoning: On-the-record authentication by TPUSA’s spokesman and a participant
+      confirm the messages describing loss of a ~$2 million annual donor over
+      refusal to cancel Carlson and pressure leaving “no choice” but to leave
+      the pro-Israel cause. The strongest opposing consideration is that the
+      native full-thread export is unpublished and the donor is unnamed, yet the
+      authenticated content matches the claim.
+    confidence: high
+  - claimId: KRK-C015
+    verdict: contradicted
+    reasoning: The same reporting that authenticates the donor-pressure texts
+      records no evidence linking the charged suspect or the killing to any
+      donor, organization or foreign state; named participants deny coercion
+      accounts. The strongest opposing consideration is that absence of shared
+      evidence is not proof of absence, yet the claim requires that the
+      environment “establishes operational involvement,” which the record does
+      not.
+    confidence: high
+  - claimId: KRK-C016
+    verdict: established
+    reasoning: A judge’s written finding held the deputy county prosecutor in civil
+      contempt for a pretrial-publicity violation (guilt statement), while
+      separately permitting ballistics correction. The strongest opposing
+      consideration is that the sanction did not remove the death penalty and
+      the judge did not reach case merits, yet the contempt finding itself is
+      adjudicated.
+    confidence: high
+  - claimId: KRK-C017
+    verdict: contradicted
+    reasoning: Rapid paving, early information changes and the contempt ruling are
+      documented, yet base-rate comparison shows comparable scenes altered as
+      fast or faster under undisputed owner authorization, and the
+      statement-ledger study finds no aggregate pattern of coordinated
+      falsehood. The strongest opposing consideration is the unique
+      authorization vacuum and missing formal release date at UVU, which keep a
+      narrower process question alive without establishing deliberate
+      concealment or destruction.
+    confidence: moderate
+  - claimId: KRK-C018
+    verdict: contradicted
+    reasoning: The only medical finding in the record is gunshot wound to the neck;
+      wound-track summary (front-to-back, downward from elevated position)
+      matches a rooftop rifle geometry and not a device at the microphone;
+      expanding-bullet base rates make retention and fragmentation expected if
+      spine is struck. The strongest opposing consideration is cellphone-video
+      optical-flow and sequencing claims plus an eyewitness proximity
+      impression, all of which remain unreplicated on native media and are
+      undercut by the physics counter-arguments the advocacy sources themselves
+      record.
+    confidence: moderate
+  - claimId: KRK-C019
+    verdict: established
+    reasoning: Missing complete autopsy package, unreconciled fragment inventory,
+      undocumented original-card custody, unreleased scene-release forms,
+      auto-deleted surrender video, and multi-terabyte digital discovery still
+      under defense processing collectively demonstrate that the public record
+      lacks the documentation required for independent audit. The strongest
+      opposing consideration is that much of the gap is ordinary pre-trial
+      posture in a capital case, yet the claim is about present public
+      completeness, which fails.
+    confidence: high
+  - claimId: KRK-C025
+    verdict: contradicted
+    reasoning: The procurement record and facility explosion are real, yet no
+      evidence connects either (or any reported flight) to the killing, the
+      charged suspect, or the microphone; the device theory pre-dated the
+      explosion by weeks and the CSB interim attributes the blast to commercial
+      cast-booster production under documented safety failures. The strongest
+      opposing consideration is the company’s shaped-charge capability and the
+      contract’s unusual phrasing, which remain non-diagnostic without delivery
+      or end-use evidence.
+    confidence: high
+  - claimId: KRK-C026
+    verdict: well_supported
+    reasoning: Sheriff’s office records responses state the surveillance footage is
+      no longer available after the 30-day retention period and was never sent
+      to any agency. The strongest opposing consideration is that the responses
+      do not explicitly confirm footage of Robinson himself existed, yet the
+      non-preservation of relevant surrender-area video is documented in the
+      office’s own words.
+    confidence: high
+  - claimId: KRK-C027
+    verdict: well_supported
+    reasoning: On-the-record interview statements by the former NCTC director assert
+      the order to stop foreign-nexus work and attribute it to the FBI director,
+      with the stated rationale being trial-protection concerns. The strongest
+      opposing consideration is the absence of FBI confirmation and
+      contemporaneous notes that the speaker was himself under investigation
+      regarding leaked material, leaving accuracy as one side’s account.
+    confidence: moderate
+  - claimId: KRK-C028
+    verdict: contradicted
+    reasoning: Zinn’s own recorded statements claim diversionary intent, yet the
+      investigating agency states there is no information of collusion with the
+      shooter; the “promised payment” detail appears only in commentary. The
+      strongest opposing consideration is that “no information at this time” is
+      not formal closure, yet the pre-arrangement or induction element required
+      by the claim lacks affirmative evidence.
+    confidence: moderate
+  - claimId: KRK-C032
+    verdict: contradicted
+    reasoning: Although an early televised announcement mentioned screwdriver DNA
+      and the charging Information omitted it, the screwdriver and its DNA
+      association (including a second male profile used for elimination) were
+      presented under oath at the preliminary hearing months later. The
+      strongest opposing consideration is the early announcement-to-filing
+      discrepancy, which is a statement-ledger issue rather than abandonment of
+      the evidence.
+    confidence: high

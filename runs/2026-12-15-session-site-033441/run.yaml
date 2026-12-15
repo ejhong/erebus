@@ -1,0 +1,14 @@
+runId: 2026-12-15-session-site-033441
+verb: session
+case: site
+date: 2026-12-15
+model: claude-opus-5-5
+promptVersion: charter@77f1055
+inputHash: null
+outcome: completed
+cost:
+  calls: 103
+  inputTokens: 11410828
+  outputTokens: 81925
+  usd: 4.860101
+notes: 103 turns; the log is runs/2026-12-15-session-site-033441/log.md
